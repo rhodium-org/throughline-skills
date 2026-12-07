@@ -1,6 +1,6 @@
 uid: TEST-0008
 type: test
-status: proposed
+status: ratified
 title: The proposed general-word list comes from signed text
 text: Have the skill propose a general-word list for a fixture graph. Each entry
   occurs in a signed item, has one meaning and one part of speech, and waits for
@@ -13,3 +13,16 @@ links:
 attrs:
   method: manual
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:57Z'
+  fingerprint: sha256:6cd20a983456960b599f7b17ad42eb429da06e171a481b34054d367392c2d034
+  content:
+    type: test
+    text: Have the skill propose a general-word list for a fixture graph. Each entry
+      occurs in a signed item, has one meaning and one part of speech, and waits
+      for a person to sign it.
+    normative: false
+    derived: false
+    attrs: {}

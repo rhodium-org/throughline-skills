@@ -1,9 +1,21 @@
 uid: NG-0007
 type: non_goal
-status: proposed
+status: ratified
 title: No language other than English, and no translation
 text: The rules and the checker cover English only. The skill does not translate
   a text into another language.
 normative: false
 attrs:
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:56Z'
+  fingerprint: sha256:87e2090e6a37db901d7e3084c3708ab612278df9ada406d95fa37fb686e40d12
+  content:
+    type: non_goal
+    text: The rules and the checker cover English only. The skill does not translate
+      a text into another language.
+    normative: false
+    derived: false
+    attrs: {}

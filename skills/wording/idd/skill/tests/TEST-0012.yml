@@ -1,6 +1,6 @@
 uid: TEST-0012
 type: test
-status: proposed
+status: ratified
 title: A generated page gets a rendering or is written to the rules
 text: Run the skill on a fixture page generated from a graph. The result is the page
   written to the rules, or a rendering that sits beside the original with a control
@@ -13,3 +13,16 @@ links:
 attrs:
   method: manual
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:57Z'
+  fingerprint: sha256:e885ac132e3b100c49da82b7cc964418f1fde303c814f8770211a43f1ae09012
+  content:
+    type: test
+    text: Run the skill on a fixture page generated from a graph. The result is the
+      page written to the rules, or a rendering that sits beside the original with
+      a control for the reader to choose.
+    normative: false
+    derived: false
+    attrs: {}

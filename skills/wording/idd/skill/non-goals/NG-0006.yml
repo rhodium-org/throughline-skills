@@ -1,9 +1,22 @@
 uid: NG-0006
 type: non_goal
-status: proposed
+status: ratified
 title: No grammar parser or part-of-speech tagger
 text: The checker matches patterns and accepts false findings. It does not parse
   grammar or tag parts of speech. The agent and the signer judge what a pattern cannot.
 normative: false
 attrs:
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:56Z'
+  fingerprint: sha256:48b38c6917e5e7da21f27c7754f71c00c329d140220f448b1ea199185fe131c6
+  content:
+    type: non_goal
+    text: The checker matches patterns and accepts false findings. It does not parse
+      grammar or tag parts of speech. The agent and the signer judge what a pattern
+      cannot.
+    normative: false
+    derived: false
+    attrs: {}

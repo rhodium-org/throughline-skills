@@ -1,6 +1,6 @@
 uid: REQ-0002
 type: requirement
-status: proposed
+status: ratified
 title: The skill ships nothing taken from ASD-STE100
 text: The skill shall ship no text, rule list or word list taken from ASD-STE100.
   Nothing it publishes shall show which words ASD-STE100 approves.
@@ -14,3 +14,16 @@ links:
 attrs:
   priority: must
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:56Z'
+  fingerprint: sha256:50315e1a605a0875c7a0aa6cb922a658c1e6af21c6b38bf14245dbfb1ff7484d
+  content:
+    type: requirement
+    text: The skill shall ship no text, rule list or word list taken from ASD-STE100.
+      Nothing it publishes shall show which words ASD-STE100 approves.
+    normative: true
+    derived: false
+    attrs:
+      priority: must

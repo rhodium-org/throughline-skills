@@ -1,6 +1,6 @@
 uid: TEST-0004
 type: test
-status: proposed
+status: ratified
 title: Sentences at and over each profile's limit
 text: Run the checker on fixture sentences of 20 and 21 words as procedural text,
   and of 25 and 26 words as descriptive text. It reports only the 21-word and the
@@ -13,3 +13,16 @@ links:
 attrs:
   method: automated
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:57Z'
+  fingerprint: sha256:30b535612a4dd1558e80b96db3f3927f3ab77fb67e1d5d36ea5352888aa18c2d
+  content:
+    type: test
+    text: Run the checker on fixture sentences of 20 and 21 words as procedural text,
+      and of 25 and 26 words as descriptive text. It reports only the 21-word and
+      the 26-word sentences.
+    normative: false
+    derived: false
+    attrs: {}

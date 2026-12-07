@@ -1,6 +1,6 @@
 uid: INT-0001
 type: intent
-status: proposed
+status: ratified
 title: Text that people and agents read correctly the first time
 text: A throughline project writes items and documents that a person or an agent
   reads correctly the first time. Each word has one meaning. A named person signs
@@ -8,3 +8,16 @@ text: A throughline project writes items and documents that a person or an agent
 normative: false
 attrs:
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:56Z'
+  fingerprint: sha256:7acbefbffcb382822811342c9e9491103362fede6c4d12ec78cdb50642d04da9
+  content:
+    type: intent
+    text: A throughline project writes items and documents that a person or an agent
+      reads correctly the first time. Each word has one meaning. A named person signs
+      each text and is accountable for it.
+    normative: false
+    derived: false
+    attrs: {}

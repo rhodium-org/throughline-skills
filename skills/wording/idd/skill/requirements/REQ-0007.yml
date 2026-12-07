@@ -1,6 +1,6 @@
 uid: REQ-0007
 type: requirement
-status: proposed
+status: ratified
 title: Words are checked against three layers
 text: With a word list, the checker shall accept three kinds of word. These are glossary
   terms, entries in the general-word list, and declared technical words. It shall
@@ -14,3 +14,18 @@ links:
 attrs:
   priority: should
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:56Z'
+  fingerprint: sha256:45bb86a18f6282f8a929a65944eeea113f1bcd26b85f3a479dcd7020412ae84b
+  content:
+    type: requirement
+    text: With a word list, the checker shall accept three kinds of word. These are
+      glossary terms, entries in the general-word list, and declared technical words.
+      It shall report every other word. It shall report each deprecated glossary
+      name with its preferred name.
+    normative: true
+    derived: false
+    attrs:
+      priority: should

@@ -1,6 +1,6 @@
 uid: TEST-0001
 type: test
-status: proposed
+status: ratified
 title: Every shipped rule is in this project's words and cites outside rules by number
 text: Read each wording rule that the skill ships. Each is in this project's words.
   Each rule that follows an outside standard has a source_ref that names a rule number,
@@ -13,3 +13,16 @@ links:
 attrs:
   method: document
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:57Z'
+  fingerprint: sha256:5cc8878a04fb03efa2bd876cde65bf2fa92c282869b59f21966fe708bccddf54
+  content:
+    type: test
+    text: Read each wording rule that the skill ships. Each is in this project's
+      words. Each rule that follows an outside standard has a source_ref that names
+      a rule number, and quotes none of its text.
+    normative: false
+    derived: false
+    attrs: {}

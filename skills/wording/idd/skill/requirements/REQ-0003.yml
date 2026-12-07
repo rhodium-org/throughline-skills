@@ -1,6 +1,6 @@
 uid: REQ-0003
 type: requirement
-status: proposed
+status: ratified
 title: Word lists come from files the user names
 text: The checker shall read each word list from a file that the user names. It shall
   also run with no word list. The skill shall ship no list built from a licensed
@@ -15,3 +15,17 @@ links:
 attrs:
   priority: must
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:56Z'
+  fingerprint: sha256:c4bbde69a15431b7e0bfe47128c4023534aa2b848696b6b905924e0c53f97899
+  content:
+    type: requirement
+    text: The checker shall read each word list from a file that the user names.
+      It shall also run with no word list. The skill shall ship no list built from
+      a licensed standard.
+    normative: true
+    derived: false
+    attrs:
+      priority: must

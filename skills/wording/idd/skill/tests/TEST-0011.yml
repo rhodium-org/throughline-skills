@@ -1,6 +1,6 @@
 uid: TEST-0011
 type: test
-status: proposed
+status: ratified
 title: A run leaves signed items alone
 text: Run the skill on a fixture graph with signed and proposed items. It proposes
   wording for new and amended items only, and proposes no change to a signed item
@@ -13,3 +13,16 @@ links:
 attrs:
   method: manual
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:57Z'
+  fingerprint: sha256:4eadb4ebf4ce9f45a09f69484bbf04b8e26d3b3f3e4187c9a1de52f4e1a76e27
+  content:
+    type: test
+    text: Run the skill on a fixture graph with signed and proposed items. It proposes
+      wording for new and amended items only, and proposes no change to a signed
+      item that nobody is amending.
+    normative: false
+    derived: false
+    attrs: {}

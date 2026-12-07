@@ -1,6 +1,6 @@
 uid: TEST-0005
 type: test
-status: proposed
+status: ratified
 title: Passive voice, perfect tenses and phrasal verbs are reported
 text: Run the checker on fixture sentences with a passive, a perfect tense and a
   phrasal verb, and on their active rewrites in the simple present. It reports each
@@ -13,3 +13,16 @@ links:
 attrs:
   method: automated
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:57Z'
+  fingerprint: sha256:52505ee48e2760740de66aa6627f83c2c121ff31061b774caa679f365ce19172
+  content:
+    type: test
+    text: Run the checker on fixture sentences with a passive, a perfect tense and
+      a phrasal verb, and on their active rewrites in the simple present. It reports
+      each of the first three, with the matched words, and none of the rewrites.
+    normative: false
+    derived: false
+    attrs: {}

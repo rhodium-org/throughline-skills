@@ -1,6 +1,6 @@
 uid: REQ-0014
 type: requirement
-status: proposed
+status: ratified
 title: No claim of endorsement or compliance
 text: A text that names an outside standard shall say that the standard's owner does
   not approve or endorse it. The skill shall not call a text compliant with, certified
@@ -17,3 +17,17 @@ links:
 attrs:
   priority: must
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:57Z'
+  fingerprint: sha256:95b271174ddffbae58f06ffcdd6a7c044e420e8a38376c50718cd0c73bca19b7
+  content:
+    type: requirement
+    text: A text that names an outside standard shall say that the standard's owner
+      does not approve or endorse it. The skill shall not call a text compliant with,
+      certified to or approved under that standard.
+    normative: true
+    derived: false
+    attrs:
+      priority: must

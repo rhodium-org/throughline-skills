@@ -1,6 +1,6 @@
 uid: TEST-0013
 type: test
-status: proposed
+status: ratified
 title: Each rendering names the AI, the rules and the signer
 text: Read each text the skill helped write. Each says that an AI drafted it, names
   the rules it follows, and names its signer or says that nobody has signed it.
@@ -12,3 +12,16 @@ links:
 attrs:
   method: document
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:57Z'
+  fingerprint: sha256:18f0f6e3b522502e0ea3e723bc3ced0eda4b8c0a0c51a60569b9eb657e14d47c
+  content:
+    type: test
+    text: Read each text the skill helped write. Each says that an AI drafted it,
+      names the rules it follows, and names its signer or says that nobody has signed
+      it.
+    normative: false
+    derived: false
+    attrs: {}

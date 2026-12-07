@@ -1,6 +1,6 @@
 uid: REQ-0011
 type: requirement
-status: proposed
+status: ratified
 title: Rules apply to new and amended items only
 text: The skill shall apply the rules to new items and to items that a person amends.
   It shall not reword signed items in bulk. Each rewording needs a new signature.
@@ -12,3 +12,17 @@ links:
 attrs:
   priority: must
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:57Z'
+  fingerprint: sha256:bf712afc1abd4120533db418d0bdebb02e3263dceb27553b667f38085b52db16
+  content:
+    type: requirement
+    text: The skill shall apply the rules to new items and to items that a person
+      amends. It shall not reword signed items in bulk. Each rewording needs a new
+      signature.
+    normative: true
+    derived: false
+    attrs:
+      priority: must

@@ -1,9 +1,21 @@
 uid: NG-0005
 type: non_goal
-status: proposed
+status: ratified
 title: No change to tl
 text: The skill changes nothing in throughline. If its machine rules prove their
   worth, an opt-in part of tl check is their upstream home.
 normative: false
 attrs:
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:56Z'
+  fingerprint: sha256:f831dbf054c0435a1b24c39d0b9d3838341dca10659bb91a5c50c4914cdee3e8
+  content:
+    type: non_goal
+    text: The skill changes nothing in throughline. If its machine rules prove their
+      worth, an opt-in part of tl check is their upstream home.
+    normative: false
+    derived: false
+    attrs: {}

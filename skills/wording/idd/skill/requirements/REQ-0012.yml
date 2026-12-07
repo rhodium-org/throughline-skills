@@ -1,6 +1,6 @@
 uid: REQ-0012
 type: requirement
-status: proposed
+status: ratified
 title: A page is written to the rules or carries a rendering beside its original
 text: For a page generated from a graph, the skill shall write the page to the rules.
   Or it shall draft a rendering to the rules, beside the original, for the reader
@@ -13,3 +13,17 @@ links:
 attrs:
   priority: should
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:57Z'
+  fingerprint: sha256:533f8577616c4c6f367e184b3cbb2c40421bb2eaf4995d298f961334ed51ec11
+  content:
+    type: requirement
+    text: For a page generated from a graph, the skill shall write the page to the
+      rules. Or it shall draft a rendering to the rules, beside the original, for
+      the reader to choose.
+    normative: true
+    derived: false
+    attrs:
+      priority: should
