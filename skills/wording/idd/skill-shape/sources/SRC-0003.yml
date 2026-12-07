@@ -1,6 +1,6 @@
 uid: SRC-0003
 type: source
-status: proposed
+status: ratified
 title: ASD-STEMG white paper, ASD-STE100 and AI, June 2026
 text: Asks that AI be used only to support a human writer who stays accountable,
   that AI assistance be disclosed with its scope and limits, that content decisions
@@ -10,3 +10,16 @@ attrs:
   path: attachment to the design conversation of 2026-12-07; not stored
   read: '2026-12-07'
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:28:07Z'
+  fingerprint: sha256:7285ca5f224c74443f5958cd25859497994ad9003e27cfd3ba3c2ff191ad4ef4
+  content:
+    type: source
+    text: Asks that AI be used only to support a human writer who stays accountable,
+      that AI assistance be disclosed with its scope and limits, that content decisions
+      be traceable and AI performance benchmarked, and says ASD endorses no AI tool.
+    normative: true
+    derived: false
+    attrs: {}

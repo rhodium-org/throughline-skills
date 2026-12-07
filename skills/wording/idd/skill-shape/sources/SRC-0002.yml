@@ -1,6 +1,6 @@
 uid: SRC-0002
 type: source
-status: proposed
+status: ratified
 title: ASD-STE100 Issue 9 and its copyright notice, as read on 2026-12-07
 text: The specification, held privately by the operator and in no repository. Its
   copyright notice forbids reproduction or publication in whole or in part without
@@ -12,3 +12,18 @@ attrs:
   path: held privately by the operator; not in any repository
   read: '2026-12-07'
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:28:07Z'
+  fingerprint: sha256:3e3c01b6cbf35c49141caa55d520d21a1526fcc92ac76145d071fab820ed9b28
+  content:
+    type: source
+    text: The specification, held privately by the operator and in no repository.
+      Its copyright notice forbids reproduction or publication in whole or in part
+      without ASD's written authority and grants free rights only to named groups
+      this project is not in. Its name is an EU trade mark. Read for its notices,
+      its writing rules and its dictionary; none of its text is recorded here.
+    normative: true
+    derived: false
+    attrs: {}
