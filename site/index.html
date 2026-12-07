@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>throughline skills for Claude Code — IDDⁿ</title>
-<meta name="description" content="A Claude Code plugin marketplace for working in throughline IDD requirements repositories: /tl:shape, /tl:challenge, /tl:multigraph, /tl:reconcile, /tl:inspect, /tl:assess and /tl:glossary.">
+<meta name="description" content="A Claude Code plugin marketplace for working in throughline IDD requirements repositories: /tl:shape, /tl:challenge, /tl:multigraph, /tl:reconcile, /tl:inspect, /tl:assess, /tl:glossary and /tl:wording.">
 <link rel="canonical" href="https://skills.iddn.uk/">
 <meta name="theme-color" content="#0E1014" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#F2F4F7" media="(prefers-color-scheme: light)">
@@ -257,6 +257,19 @@ footer{border-top:1px solid var(--hairline); padding-top:1.25rem}
       <p>A later run says which entries a change to the graph touched before it
       changes anything, and treats a definition that would change while its
       sources did not as a sign the source is ambiguous.</p>
+    </article>
+    <article class="panel">
+      <span class="when">When a text must be read one way only</span>
+      <h3>/tl:wording</h3>
+      <p>Checks the wording of items and of the pages made from them: long
+      sentences, passive voice, perfect tenses, phrasal verbs, semicolons,
+      two obligations in one sentence and asides, and, against word lists you
+      name, every word on none of them. Findings name the item or the page
+      block and the rule.</p>
+      <p>The agent drafts rewrites, or a plain rendering beside a page's
+      original, and says that it drafted them. A named person signs. The skill
+      ships no outside standard's text or word list and claims no compliance
+      with one.</p>
     </article>
   </div>
   <p>Each skill activates on its own when Claude notices the situation it
