@@ -1,0 +1,15 @@
+uid: SRC-0001
+type: source
+status: proposed
+title: The project brief for the wording skill
+text: 'Records the design conversation of 2026-12-07 and the parking-register trial:
+  a skill that controls the wording of items and generated documents, named wording;
+  rules in our own words citing any outside standard by number only; three vocabulary
+  layers, two of them already in the glossary standard; a standard-library checker
+  for the structural rules, vocabulary checked only against lists the user supplies;
+  disclosure, non-endorsement and a human signature on everything it helps write.'
+normative: true
+attrs:
+  path: skills/wording/references/brief.md
+  read: '2026-12-07'
+  origin: ai

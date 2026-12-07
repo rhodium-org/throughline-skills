@@ -1,0 +1,20 @@
+uid: DEC-0006
+type: decision
+status: proposed
+title: Constraints register (CON, constraint, delivery root)
+text: 'One item per outside obligation: the specification''s copyright, its trade
+  mark, the white paper''s guidance on AI, and the disclosure duty for AI-written
+  text. A constraint is a delivery root, so each must have a requirement that derives
+  from it, and an amendment to one flags those requirements suspect.'
+normative: true
+links:
+- target: NEED-0003
+  type: derives_from
+  stamp: sha256:ff3ae19499fec54dbc04359862936b85fdeac06807904932c84fb495007087b9
+attrs:
+  kind: register
+  prefix: CON
+  dir: constraints
+  item_type: constraint
+  grounding: delivery-root
+  origin: ai

@@ -1,0 +1,15 @@
+uid: DEC-0001
+type: decision
+status: proposed
+title: Name the graph skill
+text: The thing being built is a skill, so its graph is idd/skill/ under skills/wording/,
+  as reconcile's and shape's are.
+normative: true
+links:
+- target: DOM-0001
+  type: derives_from
+  stamp: sha256:aea951eea86a627ef33482451d530a7466fcfc48b74320d0da3bbe701efb8186
+attrs:
+  kind: name
+  dir: skill
+  origin: ai

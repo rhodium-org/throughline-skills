@@ -1,0 +1,16 @@
+uid: NEED-0004
+type: need
+status: proposed
+title: What the skill deliberately does not do is recorded where a reader will find
+  it
+text: No ASD text or dictionary in any repository, no rule-by-rule public restatement
+  of ASD-STE100, no claim of compliance or endorsement, no bulk rewording of signed
+  items, no ratification, no change to tl. A proposal to extend the skill must be
+  able to be pointed at the non-goal it crosses.
+normative: true
+links:
+- target: DOM-0001
+  type: derives_from
+  stamp: sha256:aea951eea86a627ef33482451d530a7466fcfc48b74320d0da3bbe701efb8186
+attrs:
+  origin: ai

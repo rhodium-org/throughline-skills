@@ -1,0 +1,31 @@
+uid: DOM-0001
+type: domain
+status: proposed
+title: A Claude Code skill in the tl plugin that controls the wording of items and
+  generated documents
+text: 'The thing being built is an Agent Skill: a SKILL.md holding the judgement
+  and a standard-library script holding the mechanics, shipped in the tl plugin beside
+  glossary, challenge and reconcile. It sets wording rules for new and amended items
+  and for pages generated from a graph, checks text against them, and drafts controlled
+  renderings for a person to sign. It works inside outside obligations it does not
+  control: the copyright and trade mark of ASD-STE100, and the guidance and law on
+  disclosing AI-written text.'
+normative: true
+links:
+- target: SRC-0001
+  type: derives_from
+  stamp: sha256:bc59bb7122930dcedfd7b22de4b420776a3ba44b3bd2a2351c407c795aa72c04
+- target: SRC-0002
+  type: derives_from
+  stamp: sha256:3e3c01b6cbf35c49141caa55d520d21a1526fcc92ac76145d071fab820ed9b28
+- target: SRC-0003
+  type: derives_from
+  stamp: sha256:7285ca5f224c74443f5958cd25859497994ad9003e27cfd3ba3c2ff191ad4ef4
+- target: SRC-0004
+  type: derives_from
+  stamp: sha256:142aa821c1936e22d1ca6fb4fc7e66e8eed416b6365a7b4e8b976550c8da7db7
+- target: SRC-0005
+  type: derives_from
+  stamp: sha256:17038f199cc6b72b0623a9c291605f0a29bc982260bacf7245ad54b034dfb04a
+attrs:
+  origin: ai

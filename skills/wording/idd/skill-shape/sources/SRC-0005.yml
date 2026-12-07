@@ -1,0 +1,15 @@
+uid: SRC-0005
+type: source
+status: proposed
+title: The glossary, challenge and reconcile skills and the plain-language source,
+  as the repository held them on 2026-12-07
+text: 'Read for the conventions a new skill follows and for what it can reuse: the
+  glossary standard''s preferred, alternative and deprecated names, which already
+  form two of the three vocabulary layers; challenge''s split of script mechanics
+  from agent judgement; reconcile''s graph-per-skill layout; plain-language''s original
+  rules citing ISO 24495-1 by number in source_ref.'
+normative: true
+attrs:
+  path: skills/glossary/SKILL.md; skills/challenge/SKILL.md; skills/reconcile/; rhodium-org/throughline-plain-language
+  read: '2026-12-07'
+  origin: ai

@@ -1,0 +1,16 @@
+uid: NG-0004
+type: non_goal
+status: proposed
+title: No register of the controlled language's own rules in the skill graph
+text: 'The skill graph holds the skill''s behaviour: what it checks, drafts, discloses
+  and refuses. The wording rules themselves, if published, belong in a source graph
+  of their own that any project composes, as throughline-plain-language is; whether
+  and where to publish it waits on ASD''s answer. Holding them here would tie the
+  language to one tool.'
+rationale: Considered because tl init or the brief would have suggested it.
+normative: false
+links:
+- target: NEED-0001
+  type: derives_from
+attrs:
+  origin: ai

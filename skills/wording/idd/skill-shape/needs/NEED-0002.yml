@@ -1,0 +1,13 @@
+uid: NEED-0002
+type: need
+status: proposed
+title: Every requirement can be verified by a recorded acceptance test
+text: Each rule of the checker must be recordable against fixture text whose findings
+  are known, run by the real script in CI as the other skills' fixture tests are.
+normative: true
+links:
+- target: DOM-0001
+  type: derives_from
+  stamp: sha256:aea951eea86a627ef33482451d530a7466fcfc48b74320d0da3bbe701efb8186
+attrs:
+  origin: ai

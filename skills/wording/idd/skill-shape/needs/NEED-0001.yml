@@ -1,0 +1,16 @@
+uid: NEED-0001
+type: need
+status: proposed
+title: Every behaviour the brief settles is an item a human can ratify, reject or
+  amend
+text: The checker's rules, the vocabulary layers, the two uses, the disclosure and
+  the stance on signatures must each be one requirement grounded in the intent, so
+  a change to SKILL.md or the script cites the item it serves and a reviewer can
+  reject one behaviour without the rest.
+normative: true
+links:
+- target: DOM-0001
+  type: derives_from
+  stamp: sha256:aea951eea86a627ef33482451d530a7466fcfc48b74320d0da3bbe701efb8186
+attrs:
+  origin: ai
