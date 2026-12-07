@@ -1,6 +1,6 @@
 uid: NG-0003
 type: non_goal
-status: proposed
+status: ratified
 title: No sources register in the skill graph
 text: Provenance is the shape graph's job. The skill graph reaches the brief and
   the outside documents through this shape graph, which cites them.
@@ -11,3 +11,15 @@ links:
   type: derives_from
 attrs:
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:28:07Z'
+  fingerprint: sha256:5d6ff8c70e076296121d05136fe91035e1c7e9eb130274d6c262a393c794907e
+  content:
+    type: non_goal
+    text: Provenance is the shape graph's job. The skill graph reaches the brief
+      and the outside documents through this shape graph, which cites them.
+    normative: false
+    derived: false
+    attrs: {}

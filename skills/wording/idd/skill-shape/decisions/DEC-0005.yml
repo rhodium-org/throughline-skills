@@ -1,6 +1,6 @@
 uid: DEC-0005
 type: decision
-status: proposed
+status: ratified
 title: Non-goals register (NG, non_goal, root)
 text: 'The brief''s exclusions as items: negative space a proposal can be pointed
   at. A non_goal is a root and never flagged unserved.'
@@ -16,3 +16,15 @@ attrs:
   item_type: non_goal
   grounding: root
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:28:07Z'
+  fingerprint: sha256:ba1d4103442c269783b07178c4fadd39cc0b78fcb2b89800e3d1a7e80b2bdfaa
+  content:
+    type: decision
+    text: 'The brief''s exclusions as items: negative space a proposal can be pointed
+      at. A non_goal is a root and never flagged unserved.'
+    normative: true
+    derived: false
+    attrs: {}

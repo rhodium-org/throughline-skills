@@ -1,6 +1,6 @@
 uid: DEC-0006
 type: decision
-status: proposed
+status: ratified
 title: Constraints register (CON, constraint, delivery root)
 text: 'One item per outside obligation: the specification''s copyright, its trade
   mark, the white paper''s guidance on AI, and the disclosure duty for AI-written
@@ -18,3 +18,17 @@ attrs:
   item_type: constraint
   grounding: delivery-root
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:28:07Z'
+  fingerprint: sha256:b9913ae9c514ab2219470fc02331a0e47f74859bc9f0515c4719832639808cff
+  content:
+    type: decision
+    text: 'One item per outside obligation: the specification''s copyright, its trade
+      mark, the white paper''s guidance on AI, and the disclosure duty for AI-written
+      text. A constraint is a delivery root, so each must have a requirement that
+      derives from it, and an amendment to one flags those requirements suspect.'
+    normative: true
+    derived: false
+    attrs: {}

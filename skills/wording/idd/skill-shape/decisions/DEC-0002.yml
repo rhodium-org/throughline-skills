@@ -1,6 +1,6 @@
 uid: DEC-0002
 type: decision
-status: proposed
+status: ratified
 title: Vision register (INT, intent, delivery root)
 text: 'Holds the one intent the skill is grounded in: text written so that a person
   or an agent reads it correctly the first time, with a named person accountable
@@ -20,3 +20,17 @@ attrs:
   item_type: intent
   grounding: delivery-root
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:28:07Z'
+  fingerprint: sha256:daaaee7dd7bc43bc3b048790b56aa6a3c9c9f323b95a245427e79deaf2948ee9
+  content:
+    type: decision
+    text: 'Holds the one intent the skill is grounded in: text written so that a
+      person or an agent reads it correctly the first time, with a named person accountable
+      for it. An intent is a delivery root, so every requirement must derive from
+      it.'
+    normative: true
+    derived: false
+    attrs: {}

@@ -1,6 +1,6 @@
 uid: DEC-0003
 type: decision
-status: proposed
+status: ratified
 title: Requirements register (REQ, requirement)
 text: 'One requirement per changeable behaviour: each structural rule of the checker,
   the vocabulary layers, the two uses, the disclosure, the stance on signatures and
@@ -21,3 +21,18 @@ attrs:
   item_type: requirement
   grounding: grounded
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:28:07Z'
+  fingerprint: sha256:e416e17642b7c22d394398f8a1486e60bb50608f7fc53ba32582a3d28d2caed8
+  content:
+    type: decision
+    text: 'One requirement per changeable behaviour: each structural rule of the
+      checker, the vocabulary layers, the two uses, the disclosure, the stance on
+      signatures and the boundary on what is shipped. Each derives from the intent
+      and carries a priority; a requirement that answers an outside obligation also
+      derives from that constraint.'
+    normative: true
+    derived: false
+    attrs: {}

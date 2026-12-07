@@ -1,6 +1,6 @@
 uid: SRC-0004
 type: source
-status: proposed
+status: ratified
 title: The parking-register trial on iddn.uk, as merged on 2026-12-07
 text: Both parking-register pages carry a Controlled English rendering beside the
   original, start on it, and let the reader switch, with a note naming the AI drafter,
@@ -12,3 +12,18 @@ attrs:
   path: 'rhodium-org/iddn.uk: examples/parking-register/, idd/requirements/REQ-0069.yml'
   read: '2026-12-07'
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:28:07Z'
+  fingerprint: sha256:142aa821c1936e22d1ca6fb4fc7e66e8eed416b6365a7b4e8b976550c8da7db7
+  content:
+    type: source
+    text: Both parking-register pages carry a Controlled English rendering beside
+      the original, start on it, and let the reader switch, with a note naming the
+      AI drafter, the rules and the signer (iddn.uk REQ-0069, TEST-0057, pull requests
+      19 and 21). A prototype checker cut sentences with findings on the account
+      from 132 of 137 to 3 of 220.
+    normative: true
+    derived: false
+    attrs: {}

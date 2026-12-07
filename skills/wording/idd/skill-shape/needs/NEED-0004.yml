@@ -1,6 +1,6 @@
 uid: NEED-0004
 type: need
-status: proposed
+status: ratified
 title: What the skill deliberately does not do is recorded where a reader will find
   it
 text: No ASD text or dictionary in any repository, no rule-by-rule public restatement
@@ -14,3 +14,17 @@ links:
   stamp: sha256:aea951eea86a627ef33482451d530a7466fcfc48b74320d0da3bbe701efb8186
 attrs:
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:28:07Z'
+  fingerprint: sha256:06a2cc26abc6ff0330edd5f1d7611f084e6bf67710dfbcd434fba1ebc79d6699
+  content:
+    type: need
+    text: No ASD text or dictionary in any repository, no rule-by-rule public restatement
+      of ASD-STE100, no claim of compliance or endorsement, no bulk rewording of
+      signed items, no ratification, no change to tl. A proposal to extend the skill
+      must be able to be pointed at the non-goal it crosses.
+    normative: true
+    derived: false
+    attrs: {}
