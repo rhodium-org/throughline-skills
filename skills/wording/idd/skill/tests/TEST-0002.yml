@@ -1,6 +1,6 @@
 uid: TEST-0002
 type: test
-status: proposed
+status: ratified
 title: A holder of ASD-STE100 finds none of its text or dictionary in the skill
 text: Before each release, a person who holds ASD-STE100 compares the skill's files
   with it. That person finds no copied text, no restated rule list and no mark of
@@ -13,3 +13,16 @@ links:
 attrs:
   method: manual
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:57Z'
+  fingerprint: sha256:1e197b12fad1fffd26eeda114d8a38772206bbe105caeb79825d6fa6f328fc9e
+  content:
+    type: test
+    text: Before each release, a person who holds ASD-STE100 compares the skill's
+      files with it. That person finds no copied text, no restated rule list and
+      no mark of the words it approves.
+    normative: false
+    derived: false
+    attrs: {}

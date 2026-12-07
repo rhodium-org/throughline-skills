@@ -1,6 +1,6 @@
 uid: TEST-0007
 type: test
-status: proposed
+status: ratified
 title: The three layers accept and reject the right words
 text: Run the checker with a fixture word list on a fixture graph with a glossary.
   A glossary term, a listed word and a declared technical word pass. The checker
@@ -13,3 +13,17 @@ links:
 attrs:
   method: automated
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:57Z'
+  fingerprint: sha256:cb87d71a43fecb98ffac9f1d2fdbaee21b5ddc2179ac7d5745841f5cc78e588a
+  content:
+    type: test
+    text: Run the checker with a fixture word list on a fixture graph with a glossary.
+      A glossary term, a listed word and a declared technical word pass. The checker
+      reports an unlisted word, and reports a deprecated name with its preferred
+      name.
+    normative: false
+    derived: false
+    attrs: {}

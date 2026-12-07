@@ -1,6 +1,6 @@
 uid: REQ-0001
 type: requirement
-status: proposed
+status: ratified
 title: Each wording rule is in this project's own words
 text: Each wording rule that the skill applies shall be in this project's own words.
   A rule that follows an outside standard shall cite that standard's rule by number
@@ -15,3 +15,17 @@ links:
 attrs:
   priority: must
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:56Z'
+  fingerprint: sha256:a54db18ea6c80ae25d830e851940910273f37bc42bc7b9e9619f1a34ba1bfdab
+  content:
+    type: requirement
+    text: Each wording rule that the skill applies shall be in this project's own
+      words. A rule that follows an outside standard shall cite that standard's rule
+      by number in source_ref. It shall copy none of that standard's text.
+    normative: true
+    derived: false
+    attrs:
+      priority: must

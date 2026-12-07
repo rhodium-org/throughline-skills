@@ -1,6 +1,6 @@
 uid: NG-0001
 type: non_goal
-status: proposed
+status: ratified
 title: No public rule-by-rule restatement of ASD-STE100 without ASD's authority
 text: The skill does not publish a rule set that follows ASD-STE100 rule by rule,
   in any words, until an officer of ASD gives written authority. Until then such
@@ -8,3 +8,16 @@ text: The skill does not publish a rule set that follows ASD-STE100 rule by rule
 normative: false
 attrs:
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:56Z'
+  fingerprint: sha256:42c6b83153df36194fe196992890e07f7ff87d539811c69e0eca6934cae5aa95
+  content:
+    type: non_goal
+    text: The skill does not publish a rule set that follows ASD-STE100 rule by rule,
+      in any words, until an officer of ASD gives written authority. Until then such
+      a set stays private.
+    normative: false
+    derived: false
+    attrs: {}

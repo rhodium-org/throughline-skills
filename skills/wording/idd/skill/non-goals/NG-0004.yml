@@ -1,8 +1,19 @@
 uid: NG-0004
 type: non_goal
-status: proposed
+status: ratified
 title: No ratification by the skill
 text: The skill never signs an item or a rendering on anyone's behalf.
 normative: false
 attrs:
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:56Z'
+  fingerprint: sha256:7d125e5818844490d978de7bdb9bcef9f8a3a4182d754fc67cf94323909446b1
+  content:
+    type: non_goal
+    text: The skill never signs an item or a rendering on anyone's behalf.
+    normative: false
+    derived: false
+    attrs: {}

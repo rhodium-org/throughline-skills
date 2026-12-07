@@ -1,6 +1,6 @@
 uid: TEST-0009
 type: test
-status: proposed
+status: ratified
 title: Findings carry the UID or the block, and the rule
 text: Run the checker on a fixture graph and on a fixture page. Each finding for
   the graph names an item's UID, and each finding for the page names a block. Each
@@ -13,3 +13,16 @@ links:
 attrs:
   method: automated
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:57Z'
+  fingerprint: sha256:c548eb8bcf885099ec9fe2d02a9a8d98872584900181696cdf1734d59ef7e7da
+  content:
+    type: test
+    text: Run the checker on a fixture graph and on a fixture page. Each finding
+      for the graph names an item's UID, and each finding for the page names a block.
+      Each names the rule.
+    normative: false
+    derived: false
+    attrs: {}

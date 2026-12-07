@@ -1,6 +1,6 @@
 uid: REQ-0017
 type: requirement
-status: proposed
+status: ratified
 title: The checker needs only the Python standard library
 text: The checker script shall need nothing beyond the Python standard library.
 normative: true
@@ -11,3 +11,15 @@ links:
 attrs:
   priority: must
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:57Z'
+  fingerprint: sha256:926db1b7ebcab1e7bb8ae2aaaa1376d838babbed83d2e9b17daa45b7bec0ee23
+  content:
+    type: requirement
+    text: The checker script shall need nothing beyond the Python standard library.
+    normative: true
+    derived: false
+    attrs:
+      priority: must

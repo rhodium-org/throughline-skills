@@ -1,6 +1,6 @@
 uid: TEST-0016
 type: test
-status: proposed
+status: ratified
 title: A rewrite carries its before and after figures
 text: Have the skill rewrite a fixture text. The rewrite carries the checker's findings
   for the original and for the rewrite.
@@ -12,3 +12,15 @@ links:
 attrs:
   method: manual
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:57Z'
+  fingerprint: sha256:897b9cf98d656041c25465a8598d75e99a8c17ea5c9132513399dafdb55e89b4
+  content:
+    type: test
+    text: Have the skill rewrite a fixture text. The rewrite carries the checker's
+      findings for the original and for the rewrite.
+    normative: false
+    derived: false
+    attrs: {}

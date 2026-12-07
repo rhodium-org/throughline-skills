@@ -1,6 +1,6 @@
 uid: REQ-0010
 type: requirement
-status: proposed
+status: ratified
 title: The agent judges what the checker cannot
 text: SKILL.md shall tell the agent to read each text for two things that a script
   cannot check. Each word has its one meaning. A rewrite still says what the original
@@ -13,3 +13,17 @@ links:
 attrs:
   priority: must
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:57Z'
+  fingerprint: sha256:ee3704adbc9338a4d8d0dbea6d55a650dcb34083ece2a6ae55ed02a4a531d85a
+  content:
+    type: requirement
+    text: SKILL.md shall tell the agent to read each text for two things that a script
+      cannot check. Each word has its one meaning. A rewrite still says what the
+      original said.
+    normative: true
+    derived: false
+    attrs:
+      priority: must

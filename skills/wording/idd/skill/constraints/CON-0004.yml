@@ -1,6 +1,6 @@
 uid: CON-0004
 type: constraint
-status: proposed
+status: ratified
 title: AI-generated text published to inform the public is disclosed
 text: The publisher of text that an AI generates to inform the public must disclose
   that an AI generated it. The duty does not apply when a person reviewed the text
@@ -9,3 +9,16 @@ normative: true
 attrs:
   source_ref: Regulation (EU) 2024/1689, Article 50(4)
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:56Z'
+  fingerprint: sha256:c3a8fcf8e6099083987d6838569dd87d35dc274d2b172856b936e4cd400608e4
+  content:
+    type: constraint
+    text: The publisher of text that an AI generates to inform the public must disclose
+      that an AI generated it. The duty does not apply when a person reviewed the
+      text and holds editorial responsibility for it.
+    normative: true
+    derived: false
+    attrs: {}

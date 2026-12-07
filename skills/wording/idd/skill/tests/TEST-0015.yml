@@ -1,6 +1,6 @@
 uid: TEST-0015
 type: test
-status: proposed
+status: ratified
 title: Items the skill writes stay proposed
 text: Run the skill's script on a fixture graph. Every item it writes has origin
   ai and status proposed, and no item carries a new signature.
@@ -12,3 +12,15 @@ links:
 attrs:
   method: automated
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:57Z'
+  fingerprint: sha256:5060373ad000bbf10f228cb4c45c5c5b7289514d93b8936b566e795e2abe2b7a
+  content:
+    type: test
+    text: Run the skill's script on a fixture graph. Every item it writes has origin
+      ai and status proposed, and no item carries a new signature.
+    normative: false
+    derived: false
+    attrs: {}
