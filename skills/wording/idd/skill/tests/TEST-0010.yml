@@ -1,0 +1,26 @@
+uid: TEST-0010
+type: test
+status: ratified
+title: SKILL.md tells the agent to judge meaning
+text: Read SKILL.md. It tells the agent to check each text for two things. Each word
+  has its one meaning. A rewrite still says what the original said.
+normative: false
+links:
+- target: REQ-0010
+  type: verifies
+  stamp: sha256:ee3704adbc9338a4d8d0dbea6d55a650dcb34083ece2a6ae55ed02a4a531d85a
+attrs:
+  method: document
+  origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:57Z'
+  fingerprint: sha256:6aab618f9a7accb96440514d58c7daed88fd8421fa98abc96ab570e65dbfe16e
+  content:
+    type: test
+    text: Read SKILL.md. It tells the agent to check each text for two things. Each
+      word has its one meaning. A rewrite still says what the original said.
+    normative: false
+    derived: false
+    attrs: {}

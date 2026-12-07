@@ -1,0 +1,24 @@
+uid: CON-0001
+type: constraint
+status: ratified
+title: The text of ASD-STE100 belongs to ASD
+text: The rules and the dictionary of ASD-STE100 are ASD's copyright. Reproduction
+  or publication of them, in whole or in part, needs the written authority of an
+  officer of ASD. This project does not have that authority.
+normative: true
+attrs:
+  source_ref: ASD-STE100 Issue 9 (2025-01-15), copyright notices
+  origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:56Z'
+  fingerprint: sha256:ed14efa05c4e5ce01a0cd217649306a6f1230973f84856777a9155f36bfefc87
+  content:
+    type: constraint
+    text: The rules and the dictionary of ASD-STE100 are ASD's copyright. Reproduction
+      or publication of them, in whole or in part, needs the written authority of
+      an officer of ASD. This project does not have that authority.
+    normative: true
+    derived: false
+    attrs: {}

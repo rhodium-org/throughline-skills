@@ -1,0 +1,26 @@
+uid: TEST-0017
+type: test
+status: ratified
+title: The checker imports only standard-library modules
+text: Parse the checker script. Every module it imports is in the Python standard
+  library.
+normative: false
+links:
+- target: REQ-0017
+  type: verifies
+  stamp: sha256:926db1b7ebcab1e7bb8ae2aaaa1376d838babbed83d2e9b17daa45b7bec0ee23
+attrs:
+  method: automated
+  origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:57Z'
+  fingerprint: sha256:ba6fbd121dc022c96f2fadf2ec5f1a49fe4b7ad7f2389af4654b1ea44e6c24a1
+  content:
+    type: test
+    text: Parse the checker script. Every module it imports is in the Python standard
+      library.
+    normative: false
+    derived: false
+    attrs: {}

@@ -1,0 +1,35 @@
+uid: DEC-0004
+type: decision
+status: ratified
+title: Tests register (TEST, test)
+text: One acceptance test per requirement, each verifying the requirement it is written
+  against, with a method attribute saying how it is run. Created now so the coverage
+  rule names every requirement still awaiting its test.
+normative: true
+links:
+- target: NEED-0002
+  type: derives_from
+  stamp: sha256:92babb394bac2f80ab6031050fc6fe052f80c7f52d3cfe16c37d8d8c5f421183
+- target: CON-0001
+  type: derives_from
+  stamp: sha256:04ae176551a474ce0b43587f4b1c900e3c1a05d035b38a25a427d216029fb81e
+attrs:
+  kind: register
+  prefix: TEST
+  dir: tests
+  item_type: test
+  grounding: grounded
+  origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:28:07Z'
+  fingerprint: sha256:31f09cdd7c2d13700daf5525825181d69155b0564f262afb5d436368830a5194
+  content:
+    type: decision
+    text: One acceptance test per requirement, each verifying the requirement it
+      is written against, with a method attribute saying how it is run. Created now
+      so the coverage rule names every requirement still awaiting its test.
+    normative: true
+    derived: false
+    attrs: {}

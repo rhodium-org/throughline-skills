@@ -1,0 +1,24 @@
+uid: CON-0002
+type: constraint
+status: ratified
+title: ASD-STE100 is a trade mark of ASD
+text: ASD-STE100 Simplified Technical English is an EU trade mark. A text can use
+  the name to say which rules it follows. It must not suggest that ASD approves or
+  endorses it.
+normative: true
+attrs:
+  source_ref: EU trade mark 017966390
+  origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:56Z'
+  fingerprint: sha256:103502226b45f002b0b55d2ca93b5511014c12653de4171ba78ec18f6637db63
+  content:
+    type: constraint
+    text: ASD-STE100 Simplified Technical English is an EU trade mark. A text can
+      use the name to say which rules it follows. It must not suggest that ASD approves
+      or endorses it.
+    normative: true
+    derived: false
+    attrs: {}

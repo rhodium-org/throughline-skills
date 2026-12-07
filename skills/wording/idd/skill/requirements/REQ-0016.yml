@@ -1,0 +1,29 @@
+uid: REQ-0016
+type: requirement
+status: ratified
+title: Findings before and after a rewrite are recorded
+text: When the skill rewrites a text, it shall keep the checker's findings for the
+  original and for the rewrite. It shall keep them with the rewrite.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:7acbefbffcb382822811342c9e9491103362fede6c4d12ec78cdb50642d04da9
+- target: CON-0003
+  type: derives_from
+attrs:
+  priority: should
+  origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:57Z'
+  fingerprint: sha256:89c1b7551dbee49c4642a13767c386e5aaff8602ebc7b79274890477a491feb7
+  content:
+    type: requirement
+    text: When the skill rewrites a text, it shall keep the checker's findings for
+      the original and for the rewrite. It shall keep them with the rewrite.
+    normative: true
+    derived: false
+    attrs:
+      priority: should

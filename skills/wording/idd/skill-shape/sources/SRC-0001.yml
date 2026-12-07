@@ -1,0 +1,32 @@
+uid: SRC-0001
+type: source
+status: ratified
+title: The project brief for the wording skill
+text: 'Records the design conversation of 2026-12-07 and the parking-register trial:
+  a skill that controls the wording of items and generated documents, named wording;
+  rules in our own words citing any outside standard by number only; three vocabulary
+  layers, two of them already in the glossary standard; a standard-library checker
+  for the structural rules, vocabulary checked only against lists the user supplies;
+  disclosure, non-endorsement and a human signature on everything it helps write.'
+normative: true
+attrs:
+  path: skills/wording/references/brief.md
+  read: '2026-12-07'
+  origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:28:07Z'
+  fingerprint: sha256:bc59bb7122930dcedfd7b22de4b420776a3ba44b3bd2a2351c407c795aa72c04
+  content:
+    type: source
+    text: 'Records the design conversation of 2026-12-07 and the parking-register
+      trial: a skill that controls the wording of items and generated documents,
+      named wording; rules in our own words citing any outside standard by number
+      only; three vocabulary layers, two of them already in the glossary standard;
+      a standard-library checker for the structural rules, vocabulary checked only
+      against lists the user supplies; disclosure, non-endorsement and a human signature
+      on everything it helps write.'
+    normative: true
+    derived: false
+    attrs: {}

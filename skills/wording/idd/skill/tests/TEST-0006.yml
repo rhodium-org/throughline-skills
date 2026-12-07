@@ -1,0 +1,28 @@
+uid: TEST-0006
+type: test
+status: ratified
+title: Semicolons, two obligations and asides are reported
+text: Run the checker on a fixture sentence with a semicolon, one with two obligations,
+  and one with an aside in brackets, and on their rewrites. It reports the first
+  three and none of the rewrites.
+normative: false
+links:
+- target: REQ-0006
+  type: verifies
+  stamp: sha256:c3a765d473ece95f7306dbfd23d02089399cd4ba0dbc18b845fc20c603ffef53
+attrs:
+  method: automated
+  origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:57Z'
+  fingerprint: sha256:3de818e6d2506f989499a2f72b07b0a62d3258ce35d85efb5f5c61240460a34b
+  content:
+    type: test
+    text: Run the checker on a fixture sentence with a semicolon, one with two obligations,
+      and one with an aside in brackets, and on their rewrites. It reports the first
+      three and none of the rewrites.
+    normative: false
+    derived: false
+    attrs: {}

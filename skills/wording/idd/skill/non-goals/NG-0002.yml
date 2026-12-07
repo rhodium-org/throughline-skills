@@ -1,0 +1,22 @@
+uid: NG-0002
+type: non_goal
+status: ratified
+title: No claim that a text complies with ASD-STE100
+text: The skill does not certify, score or describe a text as compliant with ASD-STE100.
+  Its checks measure this project's rules, and a person signs the result.
+normative: false
+attrs:
+  origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:56Z'
+  fingerprint: sha256:281d463ea48d1c7c08b5ff82989002905ca491c65e37864c493ae08b05410bbc
+  content:
+    type: non_goal
+    text: The skill does not certify, score or describe a text as compliant with
+      ASD-STE100. Its checks measure this project's rules, and a person signs the
+      result.
+    normative: false
+    derived: false
+    attrs: {}

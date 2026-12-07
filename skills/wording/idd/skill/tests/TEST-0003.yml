@@ -1,0 +1,28 @@
+uid: TEST-0003
+type: test
+status: ratified
+title: The checker runs with no word list, and the repository holds none
+text: Run the checker on fixture text with no word list. It reports the structural
+  findings and no vocabulary findings. The repository holds no word-list file built
+  from a licensed standard.
+normative: false
+links:
+- target: REQ-0003
+  type: verifies
+  stamp: sha256:c4bbde69a15431b7e0bfe47128c4023534aa2b848696b6b905924e0c53f97899
+attrs:
+  method: automated
+  origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:57Z'
+  fingerprint: sha256:e80faf58cefe30a08664844cc2051bd37d9b3815d18c1ad358728955a70fc556
+  content:
+    type: test
+    text: Run the checker on fixture text with no word list. It reports the structural
+      findings and no vocabulary findings. The repository holds no word-list file
+      built from a licensed standard.
+    normative: false
+    derived: false
+    attrs: {}

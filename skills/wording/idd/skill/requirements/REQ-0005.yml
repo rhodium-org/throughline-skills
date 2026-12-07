@@ -1,0 +1,27 @@
+uid: REQ-0005
+type: requirement
+status: ratified
+title: The checker reports passive voice, perfect tenses and phrasal verbs
+text: The checker shall report each sentence that uses the passive voice, a perfect
+  tense or a phrasal verb. It shall show the matched words.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:7acbefbffcb382822811342c9e9491103362fede6c4d12ec78cdb50642d04da9
+attrs:
+  priority: must
+  origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:56Z'
+  fingerprint: sha256:f71440bb0bc16d8a1ebec34bc03b80cc39982ea374509b51bbfb8a7c83526aca
+  content:
+    type: requirement
+    text: The checker shall report each sentence that uses the passive voice, a perfect
+      tense or a phrasal verb. It shall show the matched words.
+    normative: true
+    derived: false
+    attrs:
+      priority: must

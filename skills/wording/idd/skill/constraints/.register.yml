@@ -1,0 +1,4 @@
+prefix: CON
+digits: 4
+title: Constraints register (CON, constraint, delivery root)
+type: constraint

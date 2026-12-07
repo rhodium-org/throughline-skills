@@ -1,0 +1,24 @@
+uid: CON-0003
+type: constraint
+status: ratified
+title: ASD's guidance on AI and ASD-STE100
+text: AI supports a human writer, who stays accountable. Text made with AI says so,
+  with its scope and its limits. A project can trace its content decisions, and it
+  measures the performance of the AI. ASD endorses no AI tool.
+normative: true
+attrs:
+  source_ref: ASD-STEMG, ASD-STE100 and AI (June 2026)
+  origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:56Z'
+  fingerprint: sha256:3f17f0868906ef59fb5a3839d82c3ff965dafd57dbe3b779298d4c3f09fefe24
+  content:
+    type: constraint
+    text: AI supports a human writer, who stays accountable. Text made with AI says
+      so, with its scope and its limits. A project can trace its content decisions,
+      and it measures the performance of the AI. ASD endorses no AI tool.
+    normative: true
+    derived: false
+    attrs: {}

@@ -1,0 +1,28 @@
+uid: TEST-0014
+type: test
+status: ratified
+title: No text claims endorsement or compliance
+text: Read SKILL.md and each text that names an outside standard. Each such text
+  says that the owner does not approve or endorse it. None calls a text compliant,
+  certified or approved under the standard.
+normative: false
+links:
+- target: REQ-0014
+  type: verifies
+  stamp: sha256:95b271174ddffbae58f06ffcdd6a7c044e420e8a38376c50718cd0c73bca19b7
+attrs:
+  method: document
+  origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:57Z'
+  fingerprint: sha256:a9f1c0594fb5f0e039f89c4e457fa3327a2b4905e80fd81aad3bae4ef9515f29
+  content:
+    type: test
+    text: Read SKILL.md and each text that names an outside standard. Each such text
+      says that the owner does not approve or endorse it. None calls a text compliant,
+      certified or approved under the standard.
+    normative: false
+    derived: false
+    attrs: {}

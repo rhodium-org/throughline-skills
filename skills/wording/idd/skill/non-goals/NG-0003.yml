@@ -1,0 +1,21 @@
+uid: NG-0003
+type: non_goal
+status: ratified
+title: No bulk rewording of signed items
+text: The skill does not sweep a graph and reword its signed items. Each rewording
+  needs a new signature, and the person who signs carries that cost.
+normative: false
+attrs:
+  origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:56Z'
+  fingerprint: sha256:0cfef3080eb6cf3a0aa5b0124e00b96df99f4d9b85c911490b97598e157c5798
+  content:
+    type: non_goal
+    text: The skill does not sweep a graph and reword its signed items. Each rewording
+      needs a new signature, and the person who signs carries that cost.
+    normative: false
+    derived: false
+    attrs: {}

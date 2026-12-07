@@ -1,0 +1,27 @@
+uid: DEC-0001
+type: decision
+status: ratified
+title: Name the graph skill
+text: The thing being built is a skill, so its graph is idd/skill/ under skills/wording/,
+  as reconcile's and shape's are.
+normative: true
+links:
+- target: DOM-0001
+  type: derives_from
+  stamp: sha256:aea951eea86a627ef33482451d530a7466fcfc48b74320d0da3bbe701efb8186
+attrs:
+  kind: name
+  dir: skill
+  origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:28:07Z'
+  fingerprint: sha256:c32d06ba7d946bd6ba3fdd0e102b63aa956d8bd748a8afa920630c5a306755a6
+  content:
+    type: decision
+    text: The thing being built is a skill, so its graph is idd/skill/ under skills/wording/,
+      as reconcile's and shape's are.
+    normative: true
+    derived: false
+    attrs: {}

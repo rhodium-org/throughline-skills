@@ -1,0 +1,27 @@
+uid: REQ-0009
+type: requirement
+status: ratified
+title: Findings name the item or the block and the rule
+text: The checker shall report each finding against the UID of an item, or against
+  the block of an HTML page. Each finding shall name the rule that the text breaks.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:7acbefbffcb382822811342c9e9491103362fede6c4d12ec78cdb50642d04da9
+attrs:
+  priority: must
+  origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-07T08:31:57Z'
+  fingerprint: sha256:8ce2a12fb47f29a0fb91278de4c8b496d0d604f5347a426ded96188a81c1d096
+  content:
+    type: requirement
+    text: The checker shall report each finding against the UID of an item, or against
+      the block of an HTML page. Each finding shall name the rule that the text breaks.
+    normative: true
+    derived: false
+    attrs:
+      priority: must
