@@ -1,0 +1,15 @@
+uid: TEST-0012
+type: test
+status: proposed
+title: A generated page gets a rendering or is written to the rules
+text: Run the skill on a fixture page generated from a graph. The result is the page
+  written to the rules, or a rendering that sits beside the original with a control
+  for the reader to choose.
+normative: false
+links:
+- target: REQ-0012
+  type: verifies
+  stamp: sha256:533f8577616c4c6f367e184b3cbb2c40421bb2eaf4995d298f961334ed51ec11
+attrs:
+  method: manual
+  origin: ai

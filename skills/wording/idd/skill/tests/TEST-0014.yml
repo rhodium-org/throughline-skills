@@ -1,0 +1,15 @@
+uid: TEST-0014
+type: test
+status: proposed
+title: No text claims endorsement or compliance
+text: Read SKILL.md and each text that names an outside standard. Each such text
+  says that the owner does not approve or endorse it. None calls a text compliant,
+  certified or approved under the standard.
+normative: false
+links:
+- target: REQ-0014
+  type: verifies
+  stamp: sha256:95b271174ddffbae58f06ffcdd6a7c044e420e8a38376c50718cd0c73bca19b7
+attrs:
+  method: document
+  origin: ai

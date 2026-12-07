@@ -1,0 +1,11 @@
+uid: CON-0001
+type: constraint
+status: proposed
+title: The text of ASD-STE100 belongs to ASD
+text: The rules and the dictionary of ASD-STE100 are ASD's copyright. Reproduction
+  or publication of them, in whole or in part, needs the written authority of an
+  officer of ASD. This project does not have that authority.
+normative: true
+attrs:
+  source_ref: ASD-STE100 Issue 9 (2025-01-15), copyright notices
+  origin: ai

@@ -28,3 +28,5 @@ then run `python3 scripts/reconcile.py -C . scan` and expect no findings.
 | `skills/reconcile/idd/skill-shape` | `tl-reconcile-shape` |
 | `skills/shape/idd/skill` | `skill` |
 | `skills/shape/idd/skill-shape` | `skill-shape` |
+| `skills/wording/idd/skill` | `tl-wording` |
+| `skills/wording/idd/skill-shape` | `tl-wording-shape` |

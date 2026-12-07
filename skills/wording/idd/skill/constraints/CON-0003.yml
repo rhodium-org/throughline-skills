@@ -1,0 +1,11 @@
+uid: CON-0003
+type: constraint
+status: proposed
+title: ASD's guidance on AI and ASD-STE100
+text: AI supports a human writer, who stays accountable. Text made with AI says so,
+  with its scope and its limits. A project can trace its content decisions, and it
+  measures the performance of the AI. ASD endorses no AI tool.
+normative: true
+attrs:
+  source_ref: ASD-STEMG, ASD-STE100 and AI (June 2026)
+  origin: ai

@@ -1,0 +1,10 @@
+uid: INT-0001
+type: intent
+status: proposed
+title: Text that people and agents read correctly the first time
+text: A throughline project writes items and documents that a person or an agent
+  reads correctly the first time. Each word has one meaning. A named person signs
+  each text and is accountable for it.
+normative: false
+attrs:
+  origin: ai

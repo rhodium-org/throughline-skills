@@ -1,0 +1,17 @@
+uid: REQ-0003
+type: requirement
+status: proposed
+title: Word lists come from files the user names
+text: The checker shall read each word list from a file that the user names. It shall
+  also run with no word list. The skill shall ship no list built from a licensed
+  standard.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:7acbefbffcb382822811342c9e9491103362fede6c4d12ec78cdb50642d04da9
+- target: CON-0001
+  type: derives_from
+attrs:
+  priority: must
+  origin: ai

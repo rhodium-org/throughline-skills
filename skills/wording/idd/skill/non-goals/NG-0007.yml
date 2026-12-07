@@ -1,0 +1,9 @@
+uid: NG-0007
+type: non_goal
+status: proposed
+title: No language other than English, and no translation
+text: The rules and the checker cover English only. The skill does not translate
+  a text into another language.
+normative: false
+attrs:
+  origin: ai

@@ -1,0 +1,15 @@
+uid: TEST-0001
+type: test
+status: proposed
+title: Every shipped rule is in this project's words and cites outside rules by number
+text: Read each wording rule that the skill ships. Each is in this project's words.
+  Each rule that follows an outside standard has a source_ref that names a rule number,
+  and quotes none of its text.
+normative: false
+links:
+- target: REQ-0001
+  type: verifies
+  stamp: sha256:a54db18ea6c80ae25d830e851940910273f37bc42bc7b9e9619f1a34ba1bfdab
+attrs:
+  method: document
+  origin: ai

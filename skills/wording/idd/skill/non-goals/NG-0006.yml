@@ -1,0 +1,9 @@
+uid: NG-0006
+type: non_goal
+status: proposed
+title: No grammar parser or part-of-speech tagger
+text: The checker matches patterns and accepts false findings. It does not parse
+  grammar or tag parts of speech. The agent and the signer judge what a pattern cannot.
+normative: false
+attrs:
+  origin: ai

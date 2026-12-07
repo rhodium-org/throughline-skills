@@ -1,0 +1,15 @@
+uid: REQ-0008
+type: requirement
+status: proposed
+title: The general-word list is proposed from the project's signed text
+text: The skill shall propose the general-word list from the project's signed text.
+  It shall start with the verbs of the obligations. Each entry shall have one meaning
+  and one part of speech. A person signs the list.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:7acbefbffcb382822811342c9e9491103362fede6c4d12ec78cdb50642d04da9
+attrs:
+  priority: could
+  origin: ai

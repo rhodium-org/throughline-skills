@@ -1,0 +1,15 @@
+uid: TEST-0009
+type: test
+status: proposed
+title: Findings carry the UID or the block, and the rule
+text: Run the checker on a fixture graph and on a fixture page. Each finding for
+  the graph names an item's UID, and each finding for the page names a block. Each
+  names the rule.
+normative: false
+links:
+- target: REQ-0009
+  type: verifies
+  stamp: sha256:8ce2a12fb47f29a0fb91278de4c8b496d0d604f5347a426ded96188a81c1d096
+attrs:
+  method: automated
+  origin: ai

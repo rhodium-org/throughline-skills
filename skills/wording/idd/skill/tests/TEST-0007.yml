@@ -1,0 +1,15 @@
+uid: TEST-0007
+type: test
+status: proposed
+title: The three layers accept and reject the right words
+text: Run the checker with a fixture word list on a fixture graph with a glossary.
+  A glossary term, a listed word and a declared technical word pass. The checker
+  reports an unlisted word, and reports a deprecated name with its preferred name.
+normative: false
+links:
+- target: REQ-0007
+  type: verifies
+  stamp: sha256:45bb86a18f6282f8a929a65944eeea113f1bcd26b85f3a479dcd7020412ae84b
+attrs:
+  method: automated
+  origin: ai

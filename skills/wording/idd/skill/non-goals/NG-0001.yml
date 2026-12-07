@@ -1,0 +1,10 @@
+uid: NG-0001
+type: non_goal
+status: proposed
+title: No public rule-by-rule restatement of ASD-STE100 without ASD's authority
+text: The skill does not publish a rule set that follows ASD-STE100 rule by rule,
+  in any words, until an officer of ASD gives written authority. Until then such
+  a set stays private.
+normative: false
+attrs:
+  origin: ai

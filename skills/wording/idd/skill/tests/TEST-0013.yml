@@ -1,0 +1,14 @@
+uid: TEST-0013
+type: test
+status: proposed
+title: Each rendering names the AI, the rules and the signer
+text: Read each text the skill helped write. Each says that an AI drafted it, names
+  the rules it follows, and names its signer or says that nobody has signed it.
+normative: false
+links:
+- target: REQ-0013
+  type: verifies
+  stamp: sha256:752096e7e22cbee8901a6de517aa6f5804df0483464512ca914857ee8cce5b80
+attrs:
+  method: document
+  origin: ai

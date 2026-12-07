@@ -1,0 +1,15 @@
+uid: TEST-0004
+type: test
+status: proposed
+title: Sentences at and over each profile's limit
+text: Run the checker on fixture sentences of 20 and 21 words as procedural text,
+  and of 25 and 26 words as descriptive text. It reports only the 21-word and the
+  26-word sentences.
+normative: false
+links:
+- target: REQ-0004
+  type: verifies
+  stamp: sha256:9bed7b5077cf94a321f92e310f7deba8ca42af83f3ed053587d7c6dfea753176
+attrs:
+  method: automated
+  origin: ai

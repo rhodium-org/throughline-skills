@@ -1,0 +1,15 @@
+uid: TEST-0002
+type: test
+status: proposed
+title: A holder of ASD-STE100 finds none of its text or dictionary in the skill
+text: Before each release, a person who holds ASD-STE100 compares the skill's files
+  with it. That person finds no copied text, no restated rule list and no mark of
+  the words it approves.
+normative: false
+links:
+- target: REQ-0002
+  type: verifies
+  stamp: sha256:50315e1a605a0875c7a0aa6cb922a658c1e6af21c6b38bf14245dbfb1ff7484d
+attrs:
+  method: manual
+  origin: ai

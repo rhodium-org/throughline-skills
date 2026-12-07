@@ -1,0 +1,15 @@
+uid: TEST-0011
+type: test
+status: proposed
+title: A run leaves signed items alone
+text: Run the skill on a fixture graph with signed and proposed items. It proposes
+  wording for new and amended items only, and proposes no change to a signed item
+  that nobody is amending.
+normative: false
+links:
+- target: REQ-0011
+  type: verifies
+  stamp: sha256:bf712afc1abd4120533db418d0bdebb02e3263dceb27553b667f38085b52db16
+attrs:
+  method: manual
+  origin: ai

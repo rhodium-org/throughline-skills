@@ -1,0 +1,14 @@
+uid: REQ-0011
+type: requirement
+status: proposed
+title: Rules apply to new and amended items only
+text: The skill shall apply the rules to new items and to items that a person amends.
+  It shall not reword signed items in bulk. Each rewording needs a new signature.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:7acbefbffcb382822811342c9e9491103362fede6c4d12ec78cdb50642d04da9
+attrs:
+  priority: must
+  origin: ai

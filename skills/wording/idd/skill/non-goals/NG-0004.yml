@@ -1,0 +1,8 @@
+uid: NG-0004
+type: non_goal
+status: proposed
+title: No ratification by the skill
+text: The skill never signs an item or a rendering on anyone's behalf.
+normative: false
+attrs:
+  origin: ai

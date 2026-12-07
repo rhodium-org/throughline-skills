@@ -1,0 +1,14 @@
+uid: TEST-0017
+type: test
+status: proposed
+title: The checker imports only standard-library modules
+text: Parse the checker script. Every module it imports is in the Python standard
+  library.
+normative: false
+links:
+- target: REQ-0017
+  type: verifies
+  stamp: sha256:926db1b7ebcab1e7bb8ae2aaaa1376d838babbed83d2e9b17daa45b7bec0ee23
+attrs:
+  method: automated
+  origin: ai

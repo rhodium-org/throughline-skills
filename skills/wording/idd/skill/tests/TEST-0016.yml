@@ -1,0 +1,14 @@
+uid: TEST-0016
+type: test
+status: proposed
+title: A rewrite carries its before and after figures
+text: Have the skill rewrite a fixture text. The rewrite carries the checker's findings
+  for the original and for the rewrite.
+normative: false
+links:
+- target: REQ-0016
+  type: verifies
+  stamp: sha256:89c1b7551dbee49c4642a13767c386e5aaff8602ebc7b79274890477a491feb7
+attrs:
+  method: manual
+  origin: ai

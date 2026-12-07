@@ -1,0 +1,9 @@
+uid: NG-0002
+type: non_goal
+status: proposed
+title: No claim that a text complies with ASD-STE100
+text: The skill does not certify, score or describe a text as compliant with ASD-STE100.
+  Its checks measure this project's rules, and a person signs the result.
+normative: false
+attrs:
+  origin: ai

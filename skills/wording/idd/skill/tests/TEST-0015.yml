@@ -1,0 +1,14 @@
+uid: TEST-0015
+type: test
+status: proposed
+title: Items the skill writes stay proposed
+text: Run the skill's script on a fixture graph. Every item it writes has origin
+  ai and status proposed, and no item carries a new signature.
+normative: false
+links:
+- target: REQ-0015
+  type: verifies
+  stamp: sha256:4b25755ce7bebc4c86ad428e6866004cf181d7cc700fc17ac4fd3a9acbbc4b2c
+attrs:
+  method: automated
+  origin: ai

@@ -1,0 +1,19 @@
+uid: REQ-0014
+type: requirement
+status: proposed
+title: No claim of endorsement or compliance
+text: A text that names an outside standard shall say that the standard's owner does
+  not approve or endorse it. The skill shall not call a text compliant with, certified
+  to or approved under that standard.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:7acbefbffcb382822811342c9e9491103362fede6c4d12ec78cdb50642d04da9
+- target: CON-0002
+  type: derives_from
+- target: CON-0003
+  type: derives_from
+attrs:
+  priority: must
+  origin: ai

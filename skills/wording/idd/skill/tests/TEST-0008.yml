@@ -1,0 +1,15 @@
+uid: TEST-0008
+type: test
+status: proposed
+title: The proposed general-word list comes from signed text
+text: Have the skill propose a general-word list for a fixture graph. Each entry
+  occurs in a signed item, has one meaning and one part of speech, and waits for
+  a person to sign it.
+normative: false
+links:
+- target: REQ-0008
+  type: verifies
+  stamp: sha256:729985d657a0e7e3e411f888c59b10e298fac554ce4cd8c383162166baa8f8a5
+attrs:
+  method: manual
+  origin: ai

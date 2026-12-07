@@ -1,0 +1,9 @@
+uid: NG-0003
+type: non_goal
+status: proposed
+title: No bulk rewording of signed items
+text: The skill does not sweep a graph and reword its signed items. Each rewording
+  needs a new signature, and the person who signs carries that cost.
+normative: false
+attrs:
+  origin: ai
