@@ -18,13 +18,13 @@ jobs:
   gate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
         with:
           fetch-depth: 0   # a stale stamp names the commit of the edition it was written against
 
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
         with:
-          python-version: "3.12"
+          python-version: "3.15"
 
       - name: Install throughline (shape's repair needs 5.11.0 for tl register type; the glossary script needs 5.2.0 for links declared outside the graph and list attributes)
         run: pip install 'throughline>=5.11.0'
