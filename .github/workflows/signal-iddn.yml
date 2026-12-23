@@ -17,7 +17,7 @@ on:
 
 jobs:
   dispatch:
-    runs-on: [self-hosted, org, linux, docker]
+    runs-on: ubuntu-latest
     steps:
       - name: Ask iddn.uk to rebuild skills.iddn.uk
         env:
