@@ -1,0 +1,16 @@
+uid: TEST-0021
+type: test
+status: proposed
+title: SKILL.md says when a caller cites with assumes, and when it does not
+text: Read SKILL.md. Pass if it directs an agent to write a stamped assumes citation
+  at the smallest unit that depends on an item's promise, names calls, services and
+  queues, and excludes code that depends only on the signature or only passes the
+  result on.
+normative: false
+links:
+- target: REQ-0021
+  type: verifies
+  stamp: sha256:847deff743c7ac19bc49b662734f3606980cb94ae05d6facb842e8af0cc8c301
+attrs:
+  method: document
+  origin: ai

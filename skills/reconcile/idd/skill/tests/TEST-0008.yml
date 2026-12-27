@@ -4,9 +4,11 @@ status: ratified
 title: Restamping touches only the named item's citations and leaves other stale
   ones stale
 text: Make two items' citations stale, one of them unstamped elsewhere. Restamp the
-  first UID; pass if all its citations, the unstamped one included, carry its current
-  fingerprint, the second item's citation is still stale, and no command option restamps
-  both at once. The fixture is tests/test_reconcile.py.
+  first UID; pass if all its citations other than assumes, the unstamped one included,
+  carry its current fingerprint, the second item's citation is still stale, and no
+  command option restamps both at once. Cite the first item with a stale assumes
+  as well; pass if restamping the UID leaves it stale and lists it, and restamping
+  its file and line makes it current. The fixture is tests/test_reconcile.py.
 normative: false
 links:
 - target: REQ-0008

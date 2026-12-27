@@ -1,0 +1,26 @@
+uid: REQ-0021
+type: requirement
+status: proposed
+title: An agent cites what a caller relies on as it writes the call
+text: The agent writes a stamped assumes citation when the code it writes depends
+  on what a cited item promises. It places the citation at the smallest unit that
+  depends on the promise. It cites the item whether the dependence is a function
+  call, a request to a service or a message on a queue. It writes no assumes citation
+  where the code depends only on the signature, or only passes the result on.
+rationale: The caller's author knows what the call relies on; later it can only be
+  inferred. A dependence on the signature alone is the compiler's to check, and a
+  helper that passes a result on leaves the reliance with the code that uses it.
+  Citing every call would bury the reliances that matter. Whether a call depends
+  on more than the signature is a judgement, so this binds the skill's reader and
+  not the script.
+normative: true
+links:
+- target: REQ-0018
+  type: derives_from
+  stamp: sha256:5d965ed67f7e317480896d1e212fa2b763ac2fce4482833d3dd5e2a6b0afcc85
+- target: REQ-0014
+  type: derives_from
+  stamp: sha256:df9a4a3c2bdc1460a34b3feef4c5ea398ff9fd8899cd8b388b68609ec0f3753b
+attrs:
+  priority: must
+  origin: ai

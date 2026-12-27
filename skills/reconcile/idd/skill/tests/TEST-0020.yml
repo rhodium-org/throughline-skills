@@ -1,0 +1,17 @@
+uid: TEST-0020
+type: test
+status: proposed
+title: Reliance on a suspect, proposed or deferred item is reported, and on a ratified
+  one is not
+text: Cite a suspect, a proposed, a deferred and a ratified item with assumes. Pass
+  if the first is reported as relying on an item under question, the next two as
+  relying on a promise nobody has accepted, and the last is not reported. The fixture
+  is tests/test_reconcile.py.
+normative: false
+links:
+- target: REQ-0020
+  type: verifies
+  stamp: sha256:6eb34a0ad4e290b089294a801c679949e845cf4ac27770fe975f18eb2747da82
+attrs:
+  method: automated
+  origin: ai

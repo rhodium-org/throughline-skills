@@ -1,0 +1,16 @@
+uid: TEST-0022
+type: test
+status: proposed
+title: SKILL.md directs a review of each stale reliance and asks which side moves
+text: Read SKILL.md. Pass if it directs the agent to wait until the item's current
+  edition is ratified, to read each stale caller against both editions of the item,
+  to restamp by file and line only a caller that still holds, and otherwise to ask
+  the human whether the caller, the caller's own item or the changed item moves.
+normative: false
+links:
+- target: REQ-0022
+  type: verifies
+  stamp: sha256:a0a9052966412583f9b33b37b901d50b3666b0be27713f73a5f9879b355b254b
+attrs:
+  method: document
+  origin: ai

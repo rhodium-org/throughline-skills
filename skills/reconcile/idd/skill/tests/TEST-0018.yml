@@ -1,0 +1,17 @@
+uid: TEST-0018
+type: test
+status: proposed
+title: An assumes citation resolves and leaves its item uncited
+text: Build a graph with a ratified requirement, an implemented one and an automated
+  test item. Cite each from code with assumes only. Pass if every citation is counted
+  and resolves, and the three are still reported as uncited, claimed absent and not
+  wired. Cite an absent UID with assumes, and pass if it is reported with its file
+  and line. The fixture is tests/test_reconcile.py.
+normative: false
+links:
+- target: REQ-0018
+  type: verifies
+  stamp: sha256:5d965ed67f7e317480896d1e212fa2b763ac2fce4482833d3dd5e2a6b0afcc85
+attrs:
+  method: automated
+  origin: ai

@@ -1,0 +1,14 @@
+uid: NG-0007
+type: non_goal
+status: proposed
+title: No versions of signatures or bodies, and no swapping of code
+text: The skill records no hash or version of a function's signature or body, builds
+  no adapter between versions, and neither loads nor replaces running code. It versions
+  intent only, as the item's fingerprint.
+rationale: The compiler or type checker already finds the callers a signature change
+  breaks, and git already identifies a body. A tool that swaps functions could read
+  this skill's report before it swaps, but it would be another tool with a graph
+  of its own.
+normative: false
+attrs:
+  origin: ai

@@ -1,0 +1,25 @@
+uid: REQ-0019
+type: requirement
+status: proposed
+title: Stale reliances are listed by item, apart from the code that builds it
+text: The scan lists stale assumes citations under a heading of their own, after
+  the stale citations that build or verify items. It groups them by item. Each group
+  gives the number of relying places still stamped to an earlier edition, then the
+  file and line of each. Each is still a stale finding, in the JSON report and for
+  the gate.
+rationale: 'The two ask different questions. Code that builds the item must do what
+  it now says; code that relies on it must still be right when it does. One change
+  can leave many callers stale, and a count for each item says how much review the
+  change still owes. Only places that cite the item are listed: a change does not
+  spread to the callers of callers, or one edit would mark the whole program.'
+normative: true
+links:
+- target: REQ-0018
+  type: derives_from
+  stamp: sha256:5d965ed67f7e317480896d1e212fa2b763ac2fce4482833d3dd5e2a6b0afcc85
+- target: REQ-0007
+  type: derives_from
+  stamp: sha256:6a1d3a105819342010c5d56d673817a66ff812fca07e11d1a45e7b9086948c48
+attrs:
+  priority: must
+  origin: ai

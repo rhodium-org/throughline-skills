@@ -1,12 +1,18 @@
 uid: REQ-0008
 type: requirement
 status: ratified
-title: A stamp is written or refreshed only for the citations of one named item
+title: A stamp is written or refreshed only for the citations of one named item,
+  and a caller's only by file and line
 text: A restamp command sets the stamp on the citations of one named UID, or of one
   file and line, to the item's current fingerprint, adding a stamp where there was
-  none. No command restamps every stale citation at once.
-rationale: Restamping records that someone re-read the code against the item as it
-  now stands; a bulk restamp would record that without anyone having done it.
+  none. Given a UID, it leaves every assumes citation of that item as it stands and
+  lists them. An assumes citation is stamped only by file and line. No command restamps
+  every stale citation at once.
+rationale: 'Restamping records that someone re-read the code against the item as
+  it now stands; a bulk restamp would record that without anyone having done it.
+  Amended for reliances: naming the UID also stamped every caller that relies on
+  the item, so confirming the code that builds it would have accepted the change
+  for callers nobody had read.'
 normative: true
 links:
 - target: REQ-0001

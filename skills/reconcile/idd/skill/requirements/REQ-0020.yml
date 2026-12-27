@@ -1,0 +1,20 @@
+uid: REQ-0020
+type: requirement
+status: proposed
+title: Code relying on an item that is suspect or not accepted is reported
+text: 'The scan reports each assumes citation of an item at the graph''s suspect
+  status: the code relies on an item under question. It reports each one of an item
+  at the initial, proposed or deferred status: the code relies on a promise nobody
+  has accepted.'
+rationale: 'REQ-0005 reports these statuses only for implements and satisfies. A
+  caller has as much at stake: it depends on a promise that is in doubt or was never
+  made. A separate item, so REQ-0005 keeps its signature and either behaviour can
+  be rejected alone.'
+normative: true
+links:
+- target: REQ-0018
+  type: derives_from
+  stamp: sha256:5d965ed67f7e317480896d1e212fa2b763ac2fce4482833d3dd5e2a6b0afcc85
+attrs:
+  priority: should
+  origin: ai
