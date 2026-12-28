@@ -1,6 +1,6 @@
 uid: REQ-0023
 type: requirement
-status: proposed
+status: ratified
 title: When an item changes, the agent looks for callers that cite nothing
 text: 'When an item''s citations are stale, the agent searches for uncited callers.
   An uncited caller calls the code that builds the item and has no assumes citation
@@ -23,3 +23,19 @@ links:
 attrs:
   priority: should
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-28T16:48:29Z'
+  fingerprint: sha256:bb689d93a989996ad0fa43e6183440eece5f64e565cb771a792d4a61417f97a0
+  content:
+    type: requirement
+    text: 'When an item''s citations are stale, the agent searches for uncited callers.
+      An uncited caller calls the code that builds the item and has no assumes citation
+      of it. It reports each place it finds as a question: does this code rely on
+      the item? It says what it searched and how. It adds the citation only when
+      the human confirms the reliance.'
+    normative: true
+    derived: false
+    attrs:
+      priority: should

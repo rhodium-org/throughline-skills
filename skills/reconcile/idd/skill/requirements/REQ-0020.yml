@@ -1,6 +1,6 @@
 uid: REQ-0020
 type: requirement
-status: proposed
+status: ratified
 title: Code relying on an item that is suspect or not accepted is reported
 text: 'The scan reports each assumes citation of an item at the graph''s suspect
   status: the code relies on an item under question. It reports each one of an item
@@ -18,3 +18,18 @@ links:
 attrs:
   priority: should
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-28T16:48:29Z'
+  fingerprint: sha256:6eb34a0ad4e290b089294a801c679949e845cf4ac27770fe975f18eb2747da82
+  content:
+    type: requirement
+    text: 'The scan reports each assumes citation of an item at the graph''s suspect
+      status: the code relies on an item under question. It reports each one of an
+      item at the initial, proposed or deferred status: the code relies on a promise
+      nobody has accepted.'
+    normative: true
+    derived: false
+    attrs:
+      priority: should

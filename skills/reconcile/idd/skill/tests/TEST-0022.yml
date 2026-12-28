@@ -1,6 +1,6 @@
 uid: TEST-0022
 type: test
-status: proposed
+status: ratified
 title: SKILL.md directs a review of each stale reliance and asks which side moves
 text: Read SKILL.md. Pass if it directs the agent to wait until the item's current
   edition is ratified, to read each stale caller against both editions of the item,
@@ -14,3 +14,18 @@ links:
 attrs:
   method: document
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-28T16:48:29Z'
+  fingerprint: sha256:b2dbdeecadf0ca08f558c33ef2856bcc8bca2bec6aacb6f1ac6d29499ad0f3b0
+  content:
+    type: test
+    text: Read SKILL.md. Pass if it directs the agent to wait until the item's current
+      edition is ratified, to read each stale caller against both editions of the
+      item, to restamp by file and line only a caller that still holds, and otherwise
+      to ask the human whether the caller, the caller's own item or the changed item
+      moves.
+    normative: false
+    derived: false
+    attrs: {}

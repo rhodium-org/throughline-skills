@@ -18,14 +18,18 @@ attrs:
   origin: ai
 ratifications:
 - by: Henry Grech-Cini
-  fingerprint: sha256:a2f1ba181157eefe13f2050be2665c89992ca7728692cdb01efd3b70aa1dcc26
+  id: github:rhodium289
+  at: '2026-12-28T16:48:29Z'
+  fingerprint: sha256:bea658c42886274d2e9fcb4c86afb303cf70bb65851e2f257447cbd0513ec62e
   content:
     type: test
     text: Make two items' citations stale, one of them unstamped elsewhere. Restamp
-      the first UID; pass if all its citations, the unstamped one included, carry
-      its current fingerprint, the second item's citation is still stale, and no
-      command option restamps both at once. The fixture is tests/test_reconcile.py.
+      the first UID; pass if all its citations other than assumes, the unstamped
+      one included, carry its current fingerprint, the second item's citation is
+      still stale, and no command option restamps both at once. Cite the first item
+      with a stale assumes as well; pass if restamping the UID leaves it stale and
+      lists it, and restamping its file and line makes it current. The fixture is
+      tests/test_reconcile.py.
     normative: false
     derived: false
     attrs: {}
-  revision: 0928274ba89a3e09050fb6dbc4ee5fbdd25c88ac

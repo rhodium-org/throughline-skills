@@ -1,6 +1,6 @@
 uid: TEST-0020
 type: test
-status: proposed
+status: ratified
 title: Reliance on a suspect, proposed or deferred item is reported, and on a ratified
   one is not
 text: Cite a suspect, a proposed, a deferred and a ratified item with assumes. Pass
@@ -15,3 +15,17 @@ links:
 attrs:
   method: automated
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-28T16:48:29Z'
+  fingerprint: sha256:b178fc7329473d8e13eff3baf9f1a7fcff26ee77202276c504490e5d2df053c8
+  content:
+    type: test
+    text: Cite a suspect, a proposed, a deferred and a ratified item with assumes.
+      Pass if the first is reported as relying on an item under question, the next
+      two as relying on a promise nobody has accepted, and the last is not reported.
+      The fixture is tests/test_reconcile.py.
+    normative: false
+    derived: false
+    attrs: {}

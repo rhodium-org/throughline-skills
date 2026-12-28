@@ -1,6 +1,6 @@
 uid: REQ-0019
 type: requirement
-status: proposed
+status: ratified
 title: Stale reliances are listed by item, apart from the code that builds it
 text: The scan lists stale assumes citations under a heading of their own, after
   the stale citations that build or verify items. It groups them by item. Each group
@@ -23,3 +23,19 @@ links:
 attrs:
   priority: must
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-28T16:48:29Z'
+  fingerprint: sha256:ecbbf61840407424e8905323de4da26b99acd3671358818adfe9cd218a4b1bd6
+  content:
+    type: requirement
+    text: The scan lists stale assumes citations under a heading of their own, after
+      the stale citations that build or verify items. It groups them by item. Each
+      group gives the number of relying places still stamped to an earlier edition,
+      then the file and line of each. Each is still a stale finding, in the JSON
+      report and for the gate.
+    normative: true
+    derived: false
+    attrs:
+      priority: must
