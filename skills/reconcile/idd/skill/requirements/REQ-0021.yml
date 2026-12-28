@@ -1,6 +1,6 @@
 uid: REQ-0021
 type: requirement
-status: proposed
+status: ratified
 title: An agent cites what a caller relies on as it writes the call
 text: The agent writes a stamped assumes citation when the code it writes depends
   on what a cited item promises. It places the citation at the smallest unit that
@@ -24,3 +24,20 @@ links:
 attrs:
   priority: must
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-28T16:48:29Z'
+  fingerprint: sha256:847deff743c7ac19bc49b662734f3606980cb94ae05d6facb842e8af0cc8c301
+  content:
+    type: requirement
+    text: The agent writes a stamped assumes citation when the code it writes depends
+      on what a cited item promises. It places the citation at the smallest unit
+      that depends on the promise. It cites the item whether the dependence is a
+      function call, a request to a service or a message on a queue. It writes no
+      assumes citation where the code depends only on the signature, or only passes
+      the result on.
+    normative: true
+    derived: false
+    attrs:
+      priority: must

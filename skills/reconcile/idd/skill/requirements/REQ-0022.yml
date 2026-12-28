@@ -1,6 +1,6 @@
 uid: REQ-0022
 type: requirement
-status: proposed
+status: ratified
 title: Each stale reliance is reviewed alone, against both editions of the item
 text: The review waits until a person has ratified the item's current edition. For
   each stale assumes citation, the agent then reads the calling code against the
@@ -27,3 +27,20 @@ links:
 attrs:
   priority: must
   origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-28T16:48:29Z'
+  fingerprint: sha256:a0a9052966412583f9b33b37b901d50b3666b0be27713f73a5f9879b355b254b
+  content:
+    type: requirement
+    text: The review waits until a person has ratified the item's current edition.
+      For each stale assumes citation, the agent then reads the calling code against
+      the stamped edition and the current one. It reports whether the code still
+      holds. Where the code still holds, the agent restamps that citation by file
+      and line. Where it does not, the agent asks the human whether the caller, the
+      caller's own item or the changed item must move.
+    normative: true
+    derived: false
+    attrs:
+      priority: must
