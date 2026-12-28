@@ -68,7 +68,7 @@ which opens with the same marker, is not one.
 | Block comments, docstrings | a line inside opening `tl:` or `* tl:` |
 
 - **Link type.** `implements` or `satisfies` for code that builds an item,
-  `verifies` for a test, read from the graph's `[links] types`. The script
+  `verifies` for a test, `assumes` for code that relies on one (below), read from the graph's `[links] types`. The script
   rejects a word outside the vocabulary.
 - **Graph name.** In a repository with one graph, `REQ-0042` is enough. With
   more than one, every reference names its graph's project name and a slash:
@@ -80,6 +80,30 @@ which opens with the same marker, is not one.
   where it pays: items that change often, and code implementing a
   specification another repository owns. Write stamps with `restamp` (Part B),
   never by hand.
+
+### Citing what a caller relies on
+
+<!-- tl: implements tl-reconcile/REQ-0021@847deff743c7 -->
+When the code you write **depends on what a cited item promises**, cite that
+item with `assumes`, at the smallest unit that depends on it, and stamp it by
+file and line (`restamp src/checkout.py:41`, Part B):
+
+| The code | The line above it |
+|---|---|
+| `price()` builds the order total | `# tl: implements billing/REQ-0042@3f9a1c0d4e2b` |
+| `checkout()` calls it and needs the total rounded as the item says | `# tl: assumes billing/REQ-0042@3f9a1c0d4e2b` |
+
+The stamp records the edition the caller accepted. When the item changes, it
+goes stale and the scan lists the caller for review.
+
+- **Any kind of dependence counts**: a function call, a request to a service,
+  a message on a queue.
+- **Write none** where the code depends only on the signature, which the
+  compiler or the type checker checks, or only passes the result on. There
+  the code that uses the result is what relies on the item.
+- `assumes` never counts as building or testing the item.
+- A graph whose `[links] types` lacks `assumes` cannot hold these citations.
+  Say so and let its owner decide; do not use another link type instead.
 
 End the commit subject with the graph and the UIDs it serves, as this
 repository does: `… (billing REQ-0042, TEST-0042)`.
@@ -98,8 +122,8 @@ This repository holds a throughline graph. When you write or change code,
 cite the graph items it serves at the time you write it, in a comment line
 directly above the function, class, test or block that realises the item:
 the marker tl:, a link type from the graph's vocabulary (implements or
-satisfies for code, verifies for tests), then the item references,
-comma-separated, as in `# tl: implements REQ-0042` (in a repository with
+satisfies for code, verifies for tests, assumes for code that relies on what
+the item promises), then the item references, comma-separated, as in `# tl: implements REQ-0042` (in a repository with
 more than one graph, name it: `# tl: implements billing/REQ-0042`). Never
 cite in a file header. End each commit subject with the graph and UIDs it
 serves, as in (billing REQ-0042, TEST-0042).
@@ -132,10 +156,11 @@ CI once a repository is ready for it.
 | `no-such-item`, `dead-item` | code citing what the graph does not hold | is the code obsolete, or is an item missing from the graph? |
 | `uncited` | an accepted item no code builds | is it unbuilt, built without a citation, or no longer wanted? |
 | `claimed-absent` | an item at `implemented` no code builds | was it built uncited, or is the status wrong? |
-| `unaccepted` | code building an item nobody has accepted | should the item be ratified, or the code removed? |
+| `unaccepted` | code building, or relying on, an item nobody has accepted | should the item be ratified, or the code removed or changed? |
 | `under-question` | code resting on a suspect item | does the code still hold once the item is settled? |
 | `not-wired`, `unrecorded-test` | a test the graph and the test code do not both record | add the test, or the item, or the link? |
 | `stale` | a stamp written against an earlier wording | does the code still meet the item as it now reads? |
+| `stale`, under "stale reliances" | a caller not reviewed since the item it relies on changed | does the caller still hold? (step 4) |
 
 Items realised through their children are listed apart and are not findings:
 a parent requirement is usually built by what refines it. The review order
@@ -160,7 +185,33 @@ tool's output, an index), you may use it to find where an uncited item is
 probably built. Install no such tool. A code graph only narrows the search: it
 never closes a finding, because a structural link is not a written citation.
 
-### 4. Put each disagreement to the human
+### 4. Review the callers of a changed item
+
+<!-- tl: implements tl-reconcile/REQ-0022@a0a905296641 -->
+The scan lists stale `assumes` citations by item, with a count of the callers
+still to review. **Wait until a person has ratified the item's current
+edition**: a stamp goes stale on an unsigned edit, whose wording may yet
+change. Then take each caller alone:
+
+1. Read the calling code against **both editions** of the item: the stamped
+   one, from the commit the scan names, and the current one. Report whether
+   the code still holds.
+2. **It still holds**, or the rewording changed no meaning: restamp that one
+   citation by file and line. `restamp <UID>` leaves callers as they are.
+3. **It does not**: ask the human which must move: the caller, the caller's
+   own item, or the changed item. If the caller's own item is amended, that
+   item's callers go stale in turn; otherwise the change stops here.
+
+<!-- tl: implements tl-reconcile/REQ-0023@bb689d93a989 -->
+A caller that cites nothing is invisible to the scan. So when an item's
+citations are stale, **search for uncited callers** too: code that calls what
+builds the item and has no `assumes` citation of it. Use the repository's own
+tools, or a code graph it already holds. Say what you searched and how, and
+put each place to the human as a question: does this code rely on the item?
+Add the citation only when they confirm it. The result is a likely list, never
+proof that no other caller exists.
+
+### 5. Put each disagreement to the human
 
 <!-- tl: implements tl-reconcile/REQ-0012@bd066e472f8a -->
 Report every finding with **both sides as they stand**: the item (UID,
@@ -180,8 +231,8 @@ What you settle alone is only the mechanical:
   stands and the code it cites, and only if the code still meets it, restamp.
 
 ```sh
-python3 "$S" -C <repo> restamp billing/REQ-0042          # every citation of one item
-python3 "$S" -C <repo> restamp src/charge.py:41          # the citations on one line
+python3 "$S" -C <repo> restamp billing/REQ-0042          # one item's citations, except assumes
+python3 "$S" -C <repo> restamp src/charge.py:41          # the citations on one line, assumes included
 ```
 
 There is deliberately no form that restamps everything: a stamp records that
@@ -192,7 +243,7 @@ When the human decides, the change goes through the usual routes: an item is
 amended with `tl amend` and re-ratified by the human; code is changed and its
 tests run; then scan again.
 
-### 5. The citation table, for generated documents
+### 6. The citation table, for generated documents
 
 ```sh
 python3 "$S" -C <repo> table                         # print it

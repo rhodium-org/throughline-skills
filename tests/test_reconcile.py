@@ -1,9 +1,10 @@
 """Fixture tests for the reconcile skill's script.
 
-tl-reconcile TEST-0001 to TEST-0011 and TEST-0017, one per requirement the
-script carries. Each test builds a throwaway git repository holding graphs made
+tl-reconcile TEST-0001 to TEST-0011 and TEST-0017 to TEST-0020, one per
+requirement the script carries. Each test builds a throwaway git repository holding graphs made
 with the real CLI and code citing their items, and drives scripts/reconcile.py
-over it. TEST-0012 to TEST-0016 are read against SKILL.md by a person.
+over it. TEST-0012 to TEST-0016 and TEST-0021 to
+TEST-0023 are read against SKILL.md by a person.
 Needs tl from throughline 3.11.0 or later on PATH.
 """
 import ast
@@ -299,7 +300,7 @@ def test_a_stamp_goes_stale_on_text_not_title_and_names_its_edition(repo):
     assert not [f for f in report["findings"] if f.get("ref") == r2]
 
 
-# tl: verifies tl-reconcile/TEST-0008@a2f1ba181157
+# tl: verifies tl-reconcile/TEST-0008@bea658c42886
 def test_restamp_touches_only_the_named_items_citations(repo):
     g = Graph(repo, "g", "app")
     r1, r2 = g.req("One"), g.req("Two")
@@ -319,6 +320,15 @@ def test_restamp_touches_only_the_named_items_citations(repo):
     assert reconcile(repo, "restamp").returncode == 2
     assert reconcile(repo, "restamp", "--all").returncode == 2
     assert "--all" not in reconcile(repo, "restamp", "--help").stdout
+    # a caller is not accepted along with the code that builds the item
+    write(repo, "src/d.py", cite("assumes", f"{r1}@deadbeef"))
+    commit(repo)
+    r = reconcile(repo, "restamp", r1)
+    assert r.returncode == 0, r.stdout + r.stderr
+    assert "src/d.py:1" in r.stdout and "deadbeef" in (repo / "src/d.py").read_text()
+    r = reconcile(repo, "restamp", "src/d.py:1")
+    assert r.returncode == 0, r.stdout + r.stderr
+    assert (repo / "src/d.py").read_text().strip() == cite("assumes", f"{r1}@{fp}")
 
 
 # tl: verifies tl-reconcile/TEST-0009@85e10d966407
@@ -462,3 +472,71 @@ def test_a_schema_taken_from_a_source_is_the_one_the_fingerprint_reads(repo, tmp
     write(repo, "src/a.py", cite("implements", f"{r1}@{fp.split(':')[1][:12]}"))
     commit(repo)
     assert not [f for f in scan(repo)["findings"] if f["kind"] == "stale"]
+
+
+# tl: verifies tl-reconcile/TEST-0018@7075697d5a18
+def test_an_assumes_citation_resolves_and_builds_nothing(repo):
+    g = Graph(repo, "g", "app")
+    accepted, claimed = g.req("Accepted"), g.req("Claimed")
+    g.tl("status", claimed, "implemented")
+    auto = g.new("TEST", "Automated", ground=[accepted], ground_type="verifies",
+                 attrs=["method=automated"])
+    g.ratify(auto)
+    write(repo, "src/x.py", cite("assumes", accepted), cite("assumes", claimed),
+          cite("assumes", auto), cite("assumes", "REQ-0099"))
+    commit(repo)
+    report = scan(repo)
+    assert report["citations"] == 4
+    located = [(f["kind"], f["line"]) for f in report["findings"] if f.get("path")]
+    assert located == [("no-such-item", 4)]
+    found = kinds(report)
+    assert ("uncited", accepted) in found and ("claimed-absent", claimed) in found
+    assert ("not-wired", auto) in found
+
+
+# tl: verifies tl-reconcile/TEST-0019@bebe426c0771
+def test_a_changed_item_lists_its_callers_and_not_their_callers(repo):
+    g = Graph(repo, "g", "app")
+    r1, r2 = g.req("The total"), g.req("The checkout")
+    write(repo, "src/price.py", cite("implements", r1), "def price(): ...")
+    write(repo, "src/checkout.py", cite("implements", r2), cite("assumes", r1),
+          "def checkout(): return price()")
+    write(repo, "src/quote.py", cite("assumes", r1), "def quote(): return price()")
+    write(repo, "src/page.py", cite("assumes", r2), "def page(): return checkout()")
+    commit(repo)
+    for target in (r1, r2, "src/checkout.py:2", "src/quote.py:1", "src/page.py:1"):
+        r = reconcile(repo, "restamp", target)
+        assert r.returncode == 0, r.stdout + r.stderr
+    commit(repo)
+    assert scan(repo)["findings"] == []
+    g.tl("amend", r1, "--text", "The total, rounded half-even.")
+    commit(repo)
+    report = scan(repo)
+    stale = [(f["path"], f["line"]) for f in report["findings"] if f["kind"] == "stale"]
+    assert sorted(stale) == [("src/checkout.py", 2), ("src/price.py", 1), ("src/quote.py", 1)]
+    assert report["stale_reliances"] == [
+        {"ref": r1, "count": 2, "places": ["src/checkout.py:2", "src/quote.py:1"]}]
+    text = reconcile(repo, "scan").stdout
+    before, _, after = text.partition("stale reliances")
+    assert "src/price.py:1" in before and "src/price.py" not in after
+    assert "src/quote.py:1" in after and "src/quote.py" not in before
+    assert f"{r1} — 2 relying place(s)" in after and "src/page.py" not in text
+    assert reconcile(repo, "scan", "--gate").returncode == 1
+    assert reconcile(repo, "restamp", "src/quote.py:1").returncode == 0
+    assert scan(repo)["stale_reliances"] == [
+        {"ref": r1, "count": 1, "places": ["src/checkout.py:2"]}]
+
+
+# tl: verifies tl-reconcile/TEST-0020@b178fc732947
+def test_relying_on_a_suspect_or_unaccepted_item_is_reported(repo):
+    g = Graph(repo, "g", "app")
+    suspect, ratified = g.req("Suspect"), g.req("Ratified")
+    g.tl("status", suspect, "suspect")
+    proposed, deferred = g.req("Proposed", ratified=False), g.req("Deferred", ratified=False)
+    g.tl("status", deferred, "deferred")
+    write(repo, "src/x.py", *(cite("assumes", u) for u in (suspect, proposed, deferred, ratified)))
+    commit(repo)
+    located = [(f["kind"], f["line"], f["message"]) for f in scan(repo)["findings"] if f.get("path")]
+    assert sorted((k, n) for k, n, _ in located) == [
+        ("unaccepted", 2), ("unaccepted", 3), ("under-question", 1)]
+    assert all("relies on" in m for _, _, m in located)
