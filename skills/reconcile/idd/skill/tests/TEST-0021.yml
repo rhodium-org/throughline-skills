@@ -1,0 +1,30 @@
+uid: TEST-0021
+type: test
+status: ratified
+title: SKILL.md says when a caller cites with assumes, and when it does not
+text: Read SKILL.md. Pass if it directs an agent to write a stamped assumes citation
+  at the smallest unit that depends on an item's promise, names calls, services and
+  queues, and excludes code that depends only on the signature or only passes the
+  result on.
+normative: false
+links:
+- target: REQ-0021
+  type: verifies
+  stamp: sha256:847deff743c7ac19bc49b662734f3606980cb94ae05d6facb842e8af0cc8c301
+attrs:
+  method: document
+  origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-28T16:48:29Z'
+  fingerprint: sha256:acfc6f374cf2242fcb3a660aaad0ef0928db4fcad386c7e9948c6f9b24b884e8
+  content:
+    type: test
+    text: Read SKILL.md. Pass if it directs an agent to write a stamped assumes citation
+      at the smallest unit that depends on an item's promise, names calls, services
+      and queues, and excludes code that depends only on the signature or only passes
+      the result on.
+    normative: false
+    derived: false
+    attrs: {}

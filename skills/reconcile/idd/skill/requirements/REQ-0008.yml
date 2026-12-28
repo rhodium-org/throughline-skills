@@ -1,12 +1,18 @@
 uid: REQ-0008
 type: requirement
 status: ratified
-title: A stamp is written or refreshed only for the citations of one named item
+title: A stamp is written or refreshed only for the citations of one named item,
+  and a caller's only by file and line
 text: A restamp command sets the stamp on the citations of one named UID, or of one
   file and line, to the item's current fingerprint, adding a stamp where there was
-  none. No command restamps every stale citation at once.
-rationale: Restamping records that someone re-read the code against the item as it
-  now stands; a bulk restamp would record that without anyone having done it.
+  none. Given a UID, it leaves every assumes citation of that item as it stands and
+  lists them. An assumes citation is stamped only by file and line. No command restamps
+  every stale citation at once.
+rationale: 'Restamping records that someone re-read the code against the item as
+  it now stands; a bulk restamp would record that without anyone having done it.
+  Amended for reliances: naming the UID also stamped every caller that relies on
+  the item, so confirming the code that builds it would have accepted the change
+  for callers nobody had read.'
 normative: true
 links:
 - target: REQ-0001
@@ -16,14 +22,17 @@ attrs:
   origin: ai
 ratifications:
 - by: Henry Grech-Cini
-  fingerprint: sha256:6f63bce2f150bfabe673d717f8a894b676b5b5ce94786ad681b13a455e625b6a
+  id: github:rhodium289
+  at: '2026-12-28T16:48:29Z'
+  fingerprint: sha256:2664cd5f47f25cfe770f26e0158bc08a6a00406324491df1d9d86939c4e72e24
   content:
     type: requirement
     text: A restamp command sets the stamp on the citations of one named UID, or
       of one file and line, to the item's current fingerprint, adding a stamp where
-      there was none. No command restamps every stale citation at once.
+      there was none. Given a UID, it leaves every assumes citation of that item
+      as it stands and lists them. An assumes citation is stamped only by file and
+      line. No command restamps every stale citation at once.
     normative: true
     derived: false
     attrs:
       priority: must
-  revision: 0928274ba89a3e09050fb6dbc4ee5fbdd25c88ac

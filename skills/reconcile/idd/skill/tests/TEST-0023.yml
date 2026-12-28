@@ -1,0 +1,29 @@
+uid: TEST-0023
+type: test
+status: ratified
+title: SKILL.md directs a search for uncited callers and reports them as questions
+text: Read SKILL.md. Pass if it directs the agent to search for uncited callers of
+  the code that builds a changed item, to say what it searched, to put each to the
+  human as a question, and to add no citation until the human confirms it.
+normative: false
+links:
+- target: REQ-0023
+  type: verifies
+  stamp: sha256:bb689d93a989996ad0fa43e6183440eece5f64e565cb771a792d4a61417f97a0
+attrs:
+  method: document
+  origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-28T16:48:29Z'
+  fingerprint: sha256:6858e992befb9580ae9404cc412ea7da2f72b64c12e3667dc6f0204c36f2e55a
+  content:
+    type: test
+    text: Read SKILL.md. Pass if it directs the agent to search for uncited callers
+      of the code that builds a changed item, to say what it searched, to put each
+      to the human as a question, and to add no citation until the human confirms
+      it.
+    normative: false
+    derived: false
+    attrs: {}

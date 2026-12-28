@@ -1,0 +1,41 @@
+uid: REQ-0023
+type: requirement
+status: ratified
+title: When an item changes, the agent looks for callers that cite nothing
+text: 'When an item''s citations are stale, the agent searches for uncited callers.
+  An uncited caller calls the code that builds the item and has no assumes citation
+  of it. It reports each place it finds as a question: does this code rely on the
+  item? It says what it searched and how. It adds the citation only when the human
+  confirms the reliance.'
+rationale: The script sees only what is cited, so a missing citation would otherwise
+  read as no caller. The search may use the repository's own tools, or a code graph
+  already present as REQ-0016 allows. Its result is a likely list and never proof
+  that no other caller exists, so it stays out of the script's findings and the gate
+  (NG-0004).
+normative: true
+links:
+- target: REQ-0018
+  type: derives_from
+  stamp: sha256:5d965ed67f7e317480896d1e212fa2b763ac2fce4482833d3dd5e2a6b0afcc85
+- target: REQ-0016
+  type: derives_from
+  stamp: sha256:3769fec4f714bb65983c84d73001333fb98251ea743c1a8f4c6f15f70ff27cb8
+attrs:
+  priority: should
+  origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-28T16:48:29Z'
+  fingerprint: sha256:bb689d93a989996ad0fa43e6183440eece5f64e565cb771a792d4a61417f97a0
+  content:
+    type: requirement
+    text: 'When an item''s citations are stale, the agent searches for uncited callers.
+      An uncited caller calls the code that builds the item and has no assumes citation
+      of it. It reports each place it finds as a question: does this code rely on
+      the item? It says what it searched and how. It adds the citation only when
+      the human confirms the reliance.'
+    normative: true
+    derived: false
+    attrs:
+      priority: should

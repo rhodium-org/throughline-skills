@@ -1,0 +1,41 @@
+uid: REQ-0018
+type: requirement
+status: ratified
+title: A caller cites the item it relies on with assumes, which never counts as building
+  it
+text: An assumes citation says that the code depends on what the item promises. It
+  does not say that the code builds or tests the item. The scanner reads it in the
+  notation of REQ-0001, stamp included, and resolves it as any other citation. An
+  assumes citation never clears an uncited, claimed-absent or not-wired finding.
+rationale: 'A change of intent reaches the code that builds an item through its stamp,
+  and stops there: nothing marks the code that calls it. With assumes, already in
+  the link vocabulary tl init writes, the caller records the item and the edition
+  it accepted, so the stamp is the record of acceptance and REQ-0007 makes it stale.
+  Rejected: a call graph and a generated lock file of callers, which would need a
+  parser for each language (NG-0003) or a code-graph tool (NG-0005), and would miss
+  calls over HTTP and queues. Accepted cost: a caller that cites nothing is not found
+  by the script. A graph whose vocabulary has no assumes cannot use this until its
+  owner adds the type.'
+normative: true
+links:
+- target: REQ-0001
+  type: derives_from
+  stamp: sha256:efdaeb927f642d2e1d23fadd5014817a4a010729ddfba17a3e5c9c3bd2074c8d
+attrs:
+  priority: must
+  origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-28T16:48:29Z'
+  fingerprint: sha256:5d965ed67f7e317480896d1e212fa2b763ac2fce4482833d3dd5e2a6b0afcc85
+  content:
+    type: requirement
+    text: An assumes citation says that the code depends on what the item promises.
+      It does not say that the code builds or tests the item. The scanner reads it
+      in the notation of REQ-0001, stamp included, and resolves it as any other citation.
+      An assumes citation never clears an uncited, claimed-absent or not-wired finding.
+    normative: true
+    derived: false
+    attrs:
+      priority: must

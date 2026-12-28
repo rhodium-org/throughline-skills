@@ -4,6 +4,7 @@
 Code cites the graph items it serves in one comment notation, in any language:
 a comment line opening `tl: implements billing/REQ-0042@3f9a1c0d` above the
 code that builds the item, or `tl: verifies billing/TEST-0042` above the test.
+A caller that depends on what an item promises cites it with `tl: assumes`.
 SKILL.md gives the grammar in full.
 
 This script reads those citations from the files git tracks and compares them
@@ -58,6 +59,7 @@ REF_RE = re.compile(
 MIN_STAMP = 8
 WRITE_STAMP = 12
 BUILDS = ("implements", "satisfies")
+RELIES = "assumes"                 # code that depends on an item and does not build it
 BEGIN = "<!-- reconcile:begin -->"
 END = "<!-- reconcile:end -->"
 SKIP_DIRS = {".git", ".venv", "venv", "node_modules", "__pycache__"}
@@ -74,7 +76,7 @@ KINDS = {
     "dead-item": "an item at the graph's invalidated or tombstone status",
     "uncited": "an accepted item no code implements or satisfies",
     "claimed-absent": "an item at an implemented status no code implements",
-    "unaccepted": "code implementing an item nobody has accepted",
+    "unaccepted": "code implementing or relying on an item nobody has accepted",
     "under-question": "code resting on an item at the graph's suspect status",
     "not-wired": "an automated test item no test code verifies",
     "unrecorded-test": "a verifies citation the graph records no test behind",
@@ -340,6 +342,7 @@ class Finding:
     message: str
     code: str | None = None
     item: str | None = None
+    link: str | None = None
 
     def as_dict(self) -> dict:
         return {k: v for k, v in self.__dict__.items() if v is not None}
@@ -415,6 +418,7 @@ def uid_key(uid: str) -> tuple:
 # ---------------------------------------------------------------- graph-side checks
 
 # tl: implements tl-reconcile/REQ-0004@106eb6ca501d, tl-reconcile/REQ-0005@31cf438bda21, tl-reconcile/REQ-0006@3ddd98e35ec8
+# tl: implements tl-reconcile/REQ-0018@5d965ed67f7e, tl-reconcile/REQ-0020@6eb34a0ad4e2
 def graph_findings(graphs: list[Graph], resolved: list[Resolved], a) -> tuple[list, list]:
     """Findings that start from the graph: what nothing cites, what is claimed
     built and is not, what code builds that nobody accepted, and the tests.
@@ -491,6 +495,14 @@ def graph_findings(graphs: list[Graph], resolved: list[Resolved], a) -> tuple[li
             if r.citation.link in BUILDS and status == suspect:
                 findings.append(Finding("under-question", *where, ref,
                                         "the code rests on an item under question",
+                                        r.citation.text, describe(r.item)))
+            if r.citation.link == RELIES and status in unaccepted:
+                findings.append(Finding("unaccepted", *where, ref,
+                                        f"the code relies on a promise at {status}, which nobody has accepted",
+                                        r.citation.text, describe(r.item)))
+            if r.citation.link == RELIES and status == suspect:
+                findings.append(Finding("under-question", *where, ref,
+                                        "the code relies on an item under question",
                                         r.citation.text, describe(r.item)))
             if r.citation.link == "verifies" and not r.item.get("source"):
                 if r.item["type"] == a.test_type:
@@ -594,8 +606,19 @@ def stamp_findings(repo: Path, resolved: list[Resolved], graphs: list[Graph]) ->
                                 display(r.graph, r.ref.uid, graphs),
                                 f"the item has changed since the stamp ({r.ref.stamp} → "
                                 f"{current[:WRITE_STAMP]}); {then}",
-                                r.citation.text, describe(r.item)))
+                                r.citation.text, describe(r.item), r.citation.link))
     return findings
+
+
+# tl: implements tl-reconcile/REQ-0019@ecbbf6184040
+def stale_reliances(findings: list[Finding]) -> dict[str, list[Finding]]:
+    """The stale findings of code that relies on an item, by item: the callers
+    a change to it still owes a review. Only code citing the item itself."""
+    by_item = defaultdict(list)
+    for f in findings:
+        if f.kind == "stale" and f.link == RELIES:
+            by_item[f.ref].append(f)
+    return {ref: by_item[ref] for ref in sorted(by_item, key=uid_key)}
 
 
 def commit_time(repo: Path, *args: str) -> int:
@@ -652,11 +675,15 @@ def cmd_scan(repo: Path, a) -> None:
     refs = [ref for c in citations for ref in c.refs]
     stamped = sum(1 for ref in refs if ref.stamp)
     review = review_order(repo, resolved, graphs)
+    reliances = stale_reliances(findings)
     if a.json:
         print(json.dumps({
             "files": files, "citations": len(citations), "references": len(refs),
             "stamped": stamped, "graphs": [g.name for g in graphs],
             "findings": [f.as_dict() for f in findings],
+            "stale_reliances": [{"ref": ref, "count": len(fs),
+                                 "places": [f"{f.path}:{f.line}" for f in fs]}
+                                for ref, fs in reliances.items()],
             "realised_through_children": [f.as_dict() for f in through_children],
             "review_order": review}, indent=2))
     else:
@@ -665,7 +692,16 @@ def cmd_scan(repo: Path, a) -> None:
               f"against {len(graphs)} graph(s)")
         print(f"\nfindings ({len(findings)}):")
         for f in findings:
-            print_finding(f)
+            if not (f.kind == "stale" and f.link == RELIES):
+                print_finding(f)
+        if reliances:
+            print("\nstale reliances, counted in the findings — callers not reviewed since "
+                  "the item changed:")
+            for ref, fs in reliances.items():
+                print(f"  {ref} — {len(fs)} relying place(s) stamped to an earlier edition")
+                print(f"      item: {fs[0].item}")
+                for f in fs:
+                    print(f"    {f.path}:{f.line} — {f.message}")
         if through_children:
             print(f"\nrealised through children — listed, not findings ({len(through_children)}):")
             for f in through_children:
@@ -722,12 +758,13 @@ def cmd_table(repo: Path, a) -> None:
     print(f"wrote the citation table ({table.count(chr(10)) - 2} row(s)) to {target}")
 
 
-# tl: implements tl-reconcile/REQ-0008@6f63bce2f150
+# tl: implements tl-reconcile/REQ-0008@2664cd5f47f2
 def cmd_restamp(repo: Path, a) -> None:
     """Stamp the citations of one item, or of one file and line, with the
-    item's current fingerprint. Deliberately no form that stamps everything."""
+    item's current fingerprint. Deliberately no form that stamps everything,
+    and an item's callers are left for FILE:LINE: each is reviewed alone."""
     graphs, _files, _citations, _findings, resolved = collect(repo, a)
-    target = a.target
+    target, callers = a.target, []
     m = re.fullmatch(r"(.+):(\d+)", target)
     if m and (repo / m.group(1)).is_file():
         chosen = [r for r in resolved
@@ -740,7 +777,16 @@ def cmd_restamp(repo: Path, a) -> None:
                                        "implements", graphs)
         if problem and problem[0] != "unknown-link-type":
             die(problem[1])
-        chosen = [r for r in resolved if r.graph is graph and r.ref.uid == rm.group("uid")]
+        named = [r for r in resolved if r.graph is graph and r.ref.uid == rm.group("uid")]
+        chosen = [r for r in named if r.citation.link != RELIES]
+        callers = [r for r in named if r.citation.link == RELIES]
+    if callers:
+        print(f"left as they stand, {len(callers)} place(s) relying on {target}; "
+              "review each and restamp it by FILE:LINE:")
+        for r in callers:
+            print(f"  {r.citation.path}:{r.citation.line} {r.ref.raw}")
+        if not chosen:
+            die(f"only {RELIES} citations name {target}; nothing restamped", 1)
     if not chosen:
         die(f"no resolving citation of {target} in the files scanned", 1)
     by_file = defaultdict(list)
@@ -791,7 +837,7 @@ def main(argv: list[str] | None = None) -> None:
     g.add_argument("--write", metavar="FILE", help="write the table between the markers in FILE")
     g.add_argument("--check", metavar="FILE", help="exit 1 when the table in FILE is stale")
     r = sub.add_parser("restamp")
-    r.add_argument("target", help="an item reference, or FILE:LINE")
+    r.add_argument("target", help="an item reference (its assumes citations are left), or FILE:LINE")
     r.add_argument("paths", nargs="*")
     r.add_argument("--exclude", action="append", metavar="GLOB")
     a = p.parse_args(argv)

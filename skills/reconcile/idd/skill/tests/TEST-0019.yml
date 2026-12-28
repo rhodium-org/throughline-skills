@@ -1,0 +1,34 @@
+uid: TEST-0019
+type: test
+status: ratified
+title: A change to an item lists each caller not yet reviewed, and no caller's caller
+text: Build two items. Cite the first with a stamped implements and from two callers
+  with a stamped assumes. Cite the second from code that calls one of those callers.
+  Amend the first item. Pass if the scan lists the implementing code as stale, lists
+  both callers in one group with a count of two, does not list the code citing the
+  second item, and exits 1 with the gate option. Restamp one caller by file and line,
+  and pass if the count is one. The fixture is tests/test_reconcile.py.
+normative: false
+links:
+- target: REQ-0019
+  type: verifies
+  stamp: sha256:ecbbf61840407424e8905323de4da26b99acd3671358818adfe9cd218a4b1bd6
+attrs:
+  method: automated
+  origin: ai
+ratifications:
+- by: Henry Grech-Cini
+  id: github:rhodium289
+  at: '2026-12-28T16:48:29Z'
+  fingerprint: sha256:bebe426c0771452d364577f03cdd094ce9897a6ddce808a4bdb5f1d15d9ce967
+  content:
+    type: test
+    text: Build two items. Cite the first with a stamped implements and from two
+      callers with a stamped assumes. Cite the second from code that calls one of
+      those callers. Amend the first item. Pass if the scan lists the implementing
+      code as stale, lists both callers in one group with a count of two, does not
+      list the code citing the second item, and exits 1 with the gate option. Restamp
+      one caller by file and line, and pass if the count is one. The fixture is tests/test_reconcile.py.
+    normative: false
+    derived: false
+    attrs: {}
